@@ -4,6 +4,7 @@ const socials = [
   { label: "LinkedIn", href: "https://www.linkedin.com/company/rareinput/" },
   { label: "Instagram", href: "https://www.instagram.com/rareinput.io" },
   { label: "Facebook", href: "https://www.facebook.com/rareinput" },
+  { label: "X", href: "https://x.com/rareinput" },
 ];
 
 export default function Home() {
