@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Footer from "@/components/footer";
 import ContactForm from "./contact-form";
 
 export const metadata: Metadata = {
@@ -9,14 +9,14 @@ export const metadata: Metadata = {
 
 export default function Contact() {
   return (
-    <main className="mx-auto min-h-svh w-full max-w-xl px-6 py-10">
-      <Link href="/" className="inline-block py-2 text-sm opacity-60 hover:opacity-100">
-        ← Back
-      </Link>
-      <h1 className="mt-8 text-4xl font-semibold tracking-tight sm:text-5xl">
-        Start a project
-      </h1>
-      <ContactForm />
-    </main>
+    <div className="flex min-h-svh flex-col px-6">
+      <main className="mx-auto w-full max-w-xl flex-1 py-16">
+        <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">
+          Start a project
+        </h1>
+        <ContactForm />
+      </main>
+      <Footer />
+    </div>
   );
 }
