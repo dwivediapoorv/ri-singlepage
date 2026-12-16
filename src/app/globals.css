@@ -3,7 +3,7 @@
 @theme {
   --color-ink: #0b0b0c;
   --color-paper: #f6f6f6;
-  --font-sans: "Figtree Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Space Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
 }
 
 :root {
