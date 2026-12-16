@@ -3,7 +3,7 @@ import "@fontsource-variable/space-grotesk";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Rare Input",
+  title: "rare Input",
   description: "We build beautiful websites and apps for businesses",
 };
 
