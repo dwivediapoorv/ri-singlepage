@@ -251,7 +251,7 @@ export default function ShopifyLanding() {
                   A Custom Website for a Print‑on‑Demand Brand
                 </h3>
                 <p className="mt-6 max-w-xl text-[17px] sm:text-lg text-brand-soft">
-                  Inavshi prints mugs and water bottles with customer photos, names and logos, for single gifts and bulk orders. We built and manage its website, and we are now moving it to Shopify.
+                  Inavshi prints mugs and water bottles with customer photos, names and logos, for single gifts and bulk orders. We built and manage its website, and we moved it to Shopify.
                 </p>
                 <figure className="mt-10 max-w-xl border-l-4 border-brand-coral pl-6">
                   <blockquote className="text-lg font-medium leading-snug sm:text-xl">
@@ -266,7 +266,7 @@ export default function ShopifyLanding() {
                 <div aria-hidden="true" className="absolute inset-[8%] rounded-full bg-brand-coral" />
                 <Image
                   src="/inavshi-home.jpg"
-                  alt="Inavshi's current custom-built website on a phone: the home page for custom printed mugs and water bottles"
+                  alt="Inavshi's website on a phone: the home page for custom printed mugs and water bottles"
                   width={600}
                   height={900}
                   className="absolute left-[4%] top-[6%] w-[44%] -rotate-[4deg] rounded-[28px] border-[6px] border-brand-ink"
