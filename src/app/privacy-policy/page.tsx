@@ -10,7 +10,7 @@ export default function PrivacyPolicy() {
     >
       <Section title="Who we are">
         <p>
-          rare Input is a web and app development agency based in Noida, Uttar Pradesh, India. In this policy, “we”, “us” and “our” mean rare Input, and “you” means anyone who visits this website.
+          rare Input is a web and app development agency based in Noida. In this policy, “we”, “us” and “our” mean rare Input, and “you” means anyone who visits this website.
         </p>
       </Section>
 
@@ -37,14 +37,11 @@ export default function PrivacyPolicy() {
         <p>We do not sell your details, and we do not use them to send you marketing emails you have not asked for.</p>
       </Section>
 
-      <Section title="Who we share it with">
-        <p>We use trusted service providers to run the website and handle your enquiry. They process your details on our behalf, only to:</p>
-        <ul className="list-disc space-y-2 pl-6">
-          <li>host this website;</li>
-          <li>keep a record of enquiries;</li>
-          <li>deliver the email notification of your enquiry to us.</li>
-        </ul>
-        <p>We may also share details where the law requires it. Some of these providers may store data outside India.</p>
+      <Section title="Who handles your details">
+        <p>
+          Your details are handled by us. We do not sell them, and we do not share them with other companies for their own use. We use standard business tools to host the website, keep records and send email, and those tools process your details only on our behalf.
+        </p>
+        <p>We may also share details where the law requires it.</p>
       </Section>
 
       <Section title="Cookies and tracking">
