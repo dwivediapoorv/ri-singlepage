@@ -39,6 +39,12 @@ const steps = [
   { title: "Launch", text: "We go live together, and stay close for what comes next." },
 ];
 
+const next = [
+  "You send us a few details",
+  "We reply with a price and a launch date",
+  "You decide, with no pressure",
+];
+
 const faqs = [
   {
     q: "How much does it cost?",
@@ -188,13 +194,26 @@ export default function ShopifyLanding() {
           </div>
         </section>
 
-        <section id="start" className="bg-brand-stone py-24 lg:py-32">
+        <section id="start" className="border-y border-brand-ink/10 bg-brand-stone py-24 lg:py-32">
           <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-2 lg:gap-24">
             <div>
               <h2 className={h2}>Get your free quote.</h2>
               <p className="mt-6 max-w-md text-xl text-brand-muted">
                 Tell us what you sell and what you need. We will reply with a price and a launch date.
               </p>
+              <ol className="mt-12 space-y-6">
+                {next.map((n, i) => (
+                  <li key={n} className="flex items-center gap-5 text-xl font-semibold">
+                    <span
+                      aria-hidden="true"
+                      className="flex size-12 shrink-0 items-center justify-center rounded-full bg-brand-coral text-xl font-bold"
+                    >
+                      {i + 1}
+                    </span>
+                    {n}
+                  </li>
+                ))}
+              </ol>
             </div>
             <div className="rounded-[28px] bg-brand-paper p-8 sm:p-10">
               <ShopifyForm />
