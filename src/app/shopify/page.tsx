@@ -195,7 +195,7 @@ export default function ShopifyLanding() {
         </section>
 
         <section id="start" className="border-y border-brand-ink/10 bg-brand-stone py-24 lg:py-32">
-          <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-2 lg:gap-24">
+          <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-2 lg:items-center lg:gap-24">
             <div>
               <h2 className={h2}>Get your free quote.</h2>
               <p className="mt-6 max-w-md text-xl text-brand-muted">
