@@ -242,29 +242,46 @@ export default function ShopifyLanding() {
               />
             </div>
           </div>
-          <div className="mx-auto mt-20 max-w-6xl px-6 lg:mt-24"><div className="grid gap-6 border-t border-brand-paper/15 pt-12 lg:grid-cols-[1fr_1.2fr] lg:gap-24 lg:pt-16">
-            <div>
-              <p className="inline-block rounded-full bg-brand-panel px-4 py-1.5 text-base font-semibold text-brand-soft">
-                Moving to Shopify
-              </p>
-              <h3 className="mt-5 text-balance text-2xl font-semibold leading-tight sm:text-[32px]">
-                A Custom Website for a Print‑on‑Demand Brand
-              </h3>
+          <div className="mx-auto mt-20 max-w-6xl px-6 lg:mt-24">
+            <div className="grid items-center gap-12 border-t border-brand-paper/15 pt-12 lg:grid-cols-2 lg:gap-24 lg:pt-16">
+              <div className="relative mx-auto aspect-square w-full max-w-[520px] lg:order-first">
+                <div aria-hidden="true" className="absolute inset-[8%] rounded-full bg-brand-coral" />
+                <Image
+                  src="/inavshi-home.jpg"
+                  alt="Inavshi's current custom-built website on a phone: the home page for custom printed mugs and water bottles"
+                  width={600}
+                  height={900}
+                  className="absolute left-[4%] top-[6%] w-[44%] -rotate-[4deg] rounded-[28px] border-[6px] border-brand-ink"
+                />
+                <Image
+                  src="/inavshi-studio.jpg"
+                  alt="Inavshi's mug design tool on a phone, where customers type a name and pick colours"
+                  width={600}
+                  height={900}
+                  className="absolute bottom-[2%] right-[4%] w-[44%] rotate-[4deg] rounded-[28px] border-[6px] border-brand-ink"
+                />
+              </div>
+              <div>
+                <p className="inline-block rounded-full bg-brand-panel px-4 py-1.5 text-base font-semibold text-brand-soft">
+                  Moving to Shopify
+                </p>
+                <h3 className="mt-5 text-balance text-2xl font-semibold leading-tight sm:text-[32px]">
+                  A Custom Website for a Print‑on‑Demand Brand
+                </h3>
+                <p className="mt-6 max-w-xl text-[17px] sm:text-lg text-brand-soft">
+                  Inavshi prints mugs and water bottles with customer photos, names and logos, for single gifts and bulk orders. We built and manage its website, and we are now moving it to Shopify.
+                </p>
+                <figure className="mt-10 max-w-xl border-l-4 border-brand-coral pl-6">
+                  <blockquote className="text-lg font-medium leading-snug sm:text-xl">
+                    &ldquo;rare Input made our transition from a custom-built platform to Shopify seamless. Their team understood our business requirements, paid attention to the finer details, and ensured the new store was built with a strong focus on user experience, functionality, and scalability&rdquo;
+                  </blockquote>
+                  <figcaption className="mt-4 text-base text-brand-soft">
+                    <span className="font-semibold text-brand-paper">Seema Sharma</span>, Founder, Inavshi
+                  </figcaption>
+                </figure>
+              </div>
             </div>
-            <div className="max-w-xl">
-            <p className="text-[17px] sm:text-lg text-brand-soft">
-              Inavshi prints mugs and water bottles with customer photos, names and logos, for single gifts and bulk orders. We built and manage its website, and we are now moving it to Shopify.
-            </p>
-            <figure className="mt-10 border-l-4 border-brand-coral pl-6">
-              <blockquote className="text-lg font-medium leading-snug sm:text-xl">
-                &ldquo;rare Input made our transition from a custom-built platform to Shopify seamless. Their team understood our business requirements, paid attention to the finer details, and ensured the new store was built with a strong focus on user experience, functionality, and scalability&rdquo;
-              </blockquote>
-              <figcaption className="mt-4 text-base text-brand-soft">
-                <span className="font-semibold text-brand-paper">Seema Sharma</span>, Founder, Inavshi
-              </figcaption>
-            </figure>
-            </div>
-          </div></div>
+          </div>
         </section>
 
         <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
