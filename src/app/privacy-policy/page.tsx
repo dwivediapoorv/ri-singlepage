@@ -38,11 +38,11 @@ export default function PrivacyPolicy() {
       </Section>
 
       <Section title="Who we share it with">
-        <p>We use a few service providers to run the website and handle your enquiry. They process your details on our behalf:</p>
+        <p>We use trusted service providers to run the website and handle your enquiry. They process your details on our behalf, only to:</p>
         <ul className="list-disc space-y-2 pl-6">
-          <li>Vercel, which hosts this website;</li>
-          <li>Google, whose Sheets we use to keep a record of enquiries;</li>
-          <li>Resend, which delivers the email notification of your enquiry to us.</li>
+          <li>host this website;</li>
+          <li>keep a record of enquiries;</li>
+          <li>deliver the email notification of your enquiry to us.</li>
         </ul>
         <p>We may also share details where the law requires it. Some of these providers may store data outside India.</p>
       </Section>
