@@ -247,10 +247,7 @@ export default function ShopifyLanding() {
           <div className="mx-auto max-w-6xl px-6 lg:mt-24">
             <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-24 lg:border-t lg:border-brand-paper/15 lg:pt-16">
               <div>
-                <p className="inline-block rounded-full bg-brand-panel px-4 py-1.5 text-base font-semibold text-brand-soft">
-                  Moving to Shopify
-                </p>
-                <h3 className="mt-5 text-balance text-2xl font-semibold leading-tight sm:text-[32px]">
+                <h3 className="text-balance text-2xl font-semibold leading-tight sm:text-[32px]">
                   A Custom Website for a Print‑on‑Demand Brand
                 </h3>
                 <p className="mt-6 max-w-xl text-[17px] sm:text-lg text-brand-soft">
