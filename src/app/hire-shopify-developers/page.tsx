@@ -180,7 +180,7 @@ export default function HireShopifyDevelopers() {
               Hire Shopify Developers for Your Store.
             </h1>
             <p className="mt-6 max-w-xl text-[17px] sm:text-lg">
-              Hire a dedicated developer, a part-time developer or a small team from rare Input, a Shopify agency in India. Our developers are Shopify experts in themes, custom apps and Shopify Plus, and one can start within a week.
+              Hire a dedicated developer, a part-time developer or a small team from rare Input, a Shopify agency. Our developers are Shopify experts in themes, custom apps and Shopify Plus, and one can start within a week.
             </p>
             <a href="#start" className={`${cta} mt-8`}>
               Hire a Shopify Developer
@@ -336,7 +336,7 @@ export default function HireShopifyDevelopers() {
         </section>
       </main>
       <footer className="px-6 py-10 text-center text-base text-brand-muted">
-        © 2026 rare Input · Noida, India
+        © 2026 rare Input · Noida
       </footer>
     </>
   );
