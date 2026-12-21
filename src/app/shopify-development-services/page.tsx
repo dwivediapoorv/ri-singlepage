@@ -390,7 +390,7 @@ export default function ShopifyLanding() {
           <h2 className={h2}>Shopify Development FAQs</h2>
           <div className="mt-12 divide-y divide-brand-ink/20 border-y border-brand-ink/20">
             {faqs.map((f) => (
-              <details key={f.q} className="group py-6">
+              <details key={f.q} name="faq" className="group py-6">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-xl font-semibold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-ink [&::-webkit-details-marker]:hidden">
                   {f.q}
                   <span aria-hidden="true" className="text-3xl transition-transform group-open:rotate-45">
