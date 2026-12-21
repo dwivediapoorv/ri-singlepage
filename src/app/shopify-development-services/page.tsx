@@ -1,5 +1,6 @@
 import Image from "next/image";
 import ShopifyForm from "./shopify-form";
+import WorkCarousel from "./work-carousel";
 
 const cta =
   "inline-block rounded-full bg-brand-coral px-8 py-4 text-base font-semibold text-brand-ink transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-ink";
@@ -206,6 +207,7 @@ export default function ShopifyLanding() {
         </section>
 
         <section className="bg-brand-ink py-24 text-brand-paper lg:py-32">
+          <WorkCarousel labels={["Clean & Conscious Care", "Inavshi"]}>
           <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-24">
             <div>
               <p className="text-base font-semibold uppercase tracking-wide text-brand-soft">
@@ -242,25 +244,8 @@ export default function ShopifyLanding() {
               />
             </div>
           </div>
-          <div className="mx-auto mt-20 max-w-6xl px-6 lg:mt-24">
-            <div className="grid items-center gap-12 border-t border-brand-paper/15 pt-12 lg:grid-cols-2 lg:gap-24 lg:pt-16">
-              <div className="relative mx-auto aspect-square w-full max-w-[520px] lg:order-first">
-                <div aria-hidden="true" className="absolute inset-[8%] rounded-full bg-brand-coral" />
-                <Image
-                  src="/inavshi-home.jpg"
-                  alt="Inavshi's current custom-built website on a phone: the home page for custom printed mugs and water bottles"
-                  width={600}
-                  height={900}
-                  className="absolute left-[4%] top-[6%] w-[44%] -rotate-[4deg] rounded-[28px] border-[6px] border-brand-ink"
-                />
-                <Image
-                  src="/inavshi-studio.jpg"
-                  alt="Inavshi's mug design tool on a phone, where customers type a name and pick colours"
-                  width={600}
-                  height={900}
-                  className="absolute bottom-[2%] right-[4%] w-[44%] rotate-[4deg] rounded-[28px] border-[6px] border-brand-ink"
-                />
-              </div>
+          <div className="mx-auto max-w-6xl px-6 lg:mt-24">
+            <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-24 lg:border-t lg:border-brand-paper/15 lg:pt-16">
               <div>
                 <p className="inline-block rounded-full bg-brand-panel px-4 py-1.5 text-base font-semibold text-brand-soft">
                   Moving to Shopify
@@ -280,8 +265,26 @@ export default function ShopifyLanding() {
                   </figcaption>
                 </figure>
               </div>
+              <div className="relative mx-auto aspect-square w-full max-w-[520px] lg:order-first">
+                <div aria-hidden="true" className="absolute inset-[8%] rounded-full bg-brand-coral" />
+                <Image
+                  src="/inavshi-home.jpg"
+                  alt="Inavshi's current custom-built website on a phone: the home page for custom printed mugs and water bottles"
+                  width={600}
+                  height={900}
+                  className="absolute left-[4%] top-[6%] w-[44%] -rotate-[4deg] rounded-[28px] border-[6px] border-brand-ink"
+                />
+                <Image
+                  src="/inavshi-studio.jpg"
+                  alt="Inavshi's mug design tool on a phone, where customers type a name and pick colours"
+                  width={600}
+                  height={900}
+                  className="absolute bottom-[2%] right-[4%] w-[44%] rotate-[4deg] rounded-[28px] border-[6px] border-brand-ink"
+                />
+              </div>
             </div>
           </div>
+          </WorkCarousel>
         </section>
 
         <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
