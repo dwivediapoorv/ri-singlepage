@@ -4,7 +4,7 @@ import ShopifyForm from "./shopify-form";
 const cta =
   "inline-block rounded-full bg-brand-coral px-8 py-4 text-base font-semibold text-brand-ink transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-ink";
 
-const h2 = "max-w-3xl text-balance text-4xl font-bold tracking-tight sm:text-[56px] sm:leading-[1.05]";
+const h2 = "max-w-3xl text-balance text-[32px] font-bold leading-[1.1] tracking-tight sm:text-[44px]";
 
 const audiences = [
   "Launching your first store",
@@ -155,10 +155,10 @@ export default function ShopifyLanding() {
             <p className="text-base font-semibold uppercase tracking-wide text-brand-muted">
               Shopify development company
             </p>
-            <h1 className="mt-5 text-balance text-5xl font-bold leading-[1.02] tracking-tight sm:text-6xl lg:text-[60px]">
+            <h1 className="mt-5 text-balance text-[40px] font-bold leading-[1.05] tracking-tight sm:text-5xl lg:text-[56px]">
               Shopify development services built to sell.
             </h1>
-            <p className="mt-6 max-w-xl text-xl">
+            <p className="mt-6 max-w-xl text-[17px] sm:text-lg">
               rare Input is a Shopify development agency. Our custom Shopify development services cover store design, themes, apps, Shopify Plus and migration. You get a free quote first.
             </p>
             <a href="#start" className={`${cta} mt-8`}>
@@ -194,11 +194,11 @@ export default function ShopifyLanding() {
                   key={o.title}
                   className="grid gap-3 border-t border-brand-ink/20 py-8 md:grid-cols-[1fr_1.1fr] md:gap-12"
                 >
-                  <h3 className="flex items-center gap-4 text-2xl font-bold sm:text-[32px] sm:leading-tight">
+                  <h3 className="flex items-center gap-4 text-xl font-semibold sm:text-[26px] sm:leading-tight">
                     <span aria-hidden="true" className="size-4 shrink-0 rounded-full bg-brand-coral" />
                     {o.title}
                   </h3>
-                  <p className="text-xl text-brand-muted">{o.text}</p>
+                  <p className="text-[17px] sm:text-lg text-brand-muted">{o.text}</p>
                 </li>
               ))}
             </ul>
@@ -212,7 +212,7 @@ export default function ShopifyLanding() {
                 Our work
               </p>
               <h2 className={`${h2} mt-6`}>A store made for a small-batch care brand.</h2>
-              <p className="mt-8 max-w-xl text-xl text-brand-soft">
+              <p className="mt-8 max-w-xl text-[17px] sm:text-lg text-brand-soft">
                 Clean &amp; Conscious Care makes handmade personal care products. We built its custom Shopify theme to the founder&rsquo;s brief and set up 31 products. The store went live in 30 days.
               </p>
             </div>
@@ -241,11 +241,11 @@ export default function ShopifyLanding() {
           <ul className="mt-12 grid gap-x-12 gap-y-10 sm:grid-cols-2">
             {reasons.map((r) => (
               <li key={r.title} className="border-t-2 border-brand-ink pt-6">
-                <h3 className="flex items-center gap-4 text-2xl font-bold">
+                <h3 className="flex items-center gap-4 text-xl font-semibold">
                   <span aria-hidden="true" className="size-4 shrink-0 rounded-full bg-brand-coral" />
                   {r.title}
                 </h3>
-                <p className="mt-3 text-xl text-brand-muted">{r.text}</p>
+                <p className="mt-3 text-[17px] sm:text-lg text-brand-muted">{r.text}</p>
               </li>
             ))}
           </ul>
@@ -254,14 +254,14 @@ export default function ShopifyLanding() {
         <section className="bg-brand-stone py-24 lg:py-32">
           <div className="mx-auto max-w-6xl px-6">
             <h2 className={h2}>Hire Shopify developers</h2>
-            <p className="mt-6 max-w-2xl text-xl text-brand-muted">
+            <p className="mt-6 max-w-2xl text-[17px] sm:text-lg text-brand-muted">
               Hire a Shopify developer for one project, or for every month. You choose how we work together.
             </p>
             <ul className="mt-12 grid gap-10 md:grid-cols-2 md:gap-12">
               {engagements.map((e) => (
                 <li key={e.title} className="border-t-2 border-brand-ink pt-6">
-                  <h3 className="text-2xl font-bold sm:text-[32px] sm:leading-tight">{e.title}</h3>
-                  <p className="mt-4 text-xl">{e.text}</p>
+                  <h3 className="text-xl font-semibold sm:text-[26px] sm:leading-tight">{e.title}</h3>
+                  <p className="mt-4 text-[17px] sm:text-lg">{e.text}</p>
                 </li>
               ))}
             </ul>
@@ -282,8 +282,8 @@ export default function ShopifyLanding() {
                 >
                   {i + 1}
                 </span>
-                <h3 className="mt-6 text-2xl font-bold">{s.title}</h3>
-                <p className="mt-3 text-xl text-brand-muted">{s.text}</p>
+                <h3 className="mt-6 text-xl font-semibold">{s.title}</h3>
+                <p className="mt-3 text-[17px] sm:text-lg text-brand-muted">{s.text}</p>
               </li>
             ))}
           </ol>
@@ -294,13 +294,13 @@ export default function ShopifyLanding() {
           <div className="mt-12 divide-y divide-brand-ink/20 border-y border-brand-ink/20">
             {faqs.map((f) => (
               <details key={f.q} className="group py-6">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-2xl font-bold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-ink [&::-webkit-details-marker]:hidden">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-xl font-semibold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-ink [&::-webkit-details-marker]:hidden">
                   {f.q}
                   <span aria-hidden="true" className="text-3xl transition-transform group-open:rotate-45">
                     +
                   </span>
                 </summary>
-                <p className="mt-4 text-xl text-brand-muted">{f.a}</p>
+                <p className="mt-4 text-[17px] sm:text-lg text-brand-muted">{f.a}</p>
               </details>
             ))}
           </div>
@@ -310,12 +310,12 @@ export default function ShopifyLanding() {
           <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-2 lg:items-center lg:gap-24">
             <div>
               <h2 className={h2}>Get your free quote.</h2>
-              <p className="mt-6 max-w-md text-xl text-brand-muted">
+              <p className="mt-6 max-w-md text-[17px] sm:text-lg text-brand-muted">
                 Tell us what you sell and what you need. We will reply with a price and a launch date.
               </p>
               <ol className="mt-12 space-y-6">
                 {next.map((n, i) => (
-                  <li key={n} className="flex items-center gap-5 text-xl font-semibold">
+                  <li key={n} className="flex items-center gap-5 text-[17px] font-semibold sm:text-lg">
                     <span
                       aria-hidden="true"
                       className="flex size-12 shrink-0 items-center justify-center rounded-full bg-brand-coral text-xl font-bold"

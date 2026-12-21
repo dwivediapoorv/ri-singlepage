@@ -13,7 +13,7 @@ export default function ShopifyForm() {
 
   if (state.status === "success") {
     return (
-      <p role="status" className="text-xl font-semibold">
+      <p role="status" className="text-lg font-semibold">
         Thanks, we have your message and will get back to you soon.
       </p>
     );
