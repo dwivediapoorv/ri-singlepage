@@ -65,6 +65,10 @@ export async function submitEnquiry(_: State, form: FormData): Promise<State> {
     };
   }
 
+  if (form.get("source") === "shopify-landing") {
+    data.details = `[Shopify landing page] ${data.details}`;
+  }
+
   // The enquiry is safe if at least one of the two receives it.
   const results = await Promise.allSettled([saveToSheet(data), sendEmail(data)]);
   for (const result of results) {
