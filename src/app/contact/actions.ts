@@ -74,6 +74,12 @@ export async function submitEnquiry(_: State, form: FormData): Promise<State> {
     data.details = `[WordPress services page] ${data.details}`;
   } else if (source === "hire-wordpress-developers") {
     data.details = `[Hire WordPress developers page] ${data.details}`;
+  } else if (source === "ai-automation-services") {
+    data.details = `[AI automation services page] ${data.details}`;
+  } else if (source === "mobile-app-services") {
+    data.details = `[Mobile app services page] ${data.details}`;
+  } else if (source === "shopify-migration") {
+    data.details = `[Shopify migration page] ${data.details}`;
   } else if (source === "website-services") {
     data.details = `[Website services page] ${data.details}`;
   } else if (source === "woocommerce-services") {

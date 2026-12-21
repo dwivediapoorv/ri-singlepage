@@ -15,3 +15,5 @@
 - [ ] Shopify migration (moving stores from WooCommerce, Magento or a custom-built site).
 - [ ] Services that sell alongside development, plus marketing services (for example Shopify and technical SEO, website speed optimization, website maintenance and support plans).
 - [ ] Each new page needs Ahrefs keyword research first, then a sitemap entry.
+- [ ] New service pages (`/ai-automation-services`, `/mobile-app-development-services`, `/shopify-migration-services`): link them with the other service pages, and do Ahrefs keyword research to refine their copy.
+- [ ] Next phase: pages for services that sell alongside development and marketing, such as technical SEO / Shopify SEO, website speed optimization, and website maintenance and support plans.
