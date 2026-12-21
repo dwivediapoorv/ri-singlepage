@@ -242,6 +242,19 @@ export default function ShopifyLanding() {
               />
             </div>
           </div>
+          <div className="mx-auto mt-20 max-w-6xl px-6 lg:mt-24"><div className="grid gap-6 border-t border-brand-paper/15 pt-12 lg:grid-cols-[1fr_1.2fr] lg:gap-24 lg:pt-16">
+            <div>
+              <p className="inline-block rounded-full bg-brand-panel px-4 py-1.5 text-base font-semibold text-brand-soft">
+                Moving to Shopify
+              </p>
+              <h3 className="mt-5 text-balance text-2xl font-semibold leading-tight sm:text-[32px]">
+                A Custom Website for a Print‑on‑Demand Brand
+              </h3>
+            </div>
+            <p className="max-w-xl text-[17px] sm:text-lg text-brand-soft">
+              Inavshi prints mugs and water bottles with customer photos, names and logos, for single gifts and bulk orders. We built and manage its website, and we are now moving it to Shopify.
+            </p>
+          </div></div>
         </section>
 
         <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
