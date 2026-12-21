@@ -251,9 +251,19 @@ export default function ShopifyLanding() {
                 A Custom Website for a Print‑on‑Demand Brand
               </h3>
             </div>
-            <p className="max-w-xl text-[17px] sm:text-lg text-brand-soft">
+            <div className="max-w-xl">
+            <p className="text-[17px] sm:text-lg text-brand-soft">
               Inavshi prints mugs and water bottles with customer photos, names and logos, for single gifts and bulk orders. We built and manage its website, and we are now moving it to Shopify.
             </p>
+            <figure className="mt-10 border-l-4 border-brand-coral pl-6">
+              <blockquote className="text-lg font-medium leading-snug sm:text-xl">
+                &ldquo;rare Input made our transition from a custom-built platform to Shopify seamless. Their team understood our business requirements, paid attention to the finer details, and ensured the new store was built with a strong focus on user experience, functionality, and scalability&rdquo;
+              </blockquote>
+              <figcaption className="mt-4 text-base text-brand-soft">
+                <span className="font-semibold text-brand-paper">Seema Sharma</span>, Founder, Inavshi
+              </figcaption>
+            </figure>
+            </div>
           </div></div>
         </section>
 
