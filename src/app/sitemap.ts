@@ -6,6 +6,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "https://www.rareinput.com/shopify-development-services" },
     { url: "https://www.rareinput.com/hire-shopify-developers" },
     { url: "https://www.rareinput.com/website-development-services" },
+    { url: "https://www.rareinput.com/privacy-policy" },
+    { url: "https://www.rareinput.com/terms" },
     { url: "https://www.rareinput.com/website-accessibility-services" },
     { url: "https://www.rareinput.com/woocommerce-seo-services" },
     { url: "https://www.rareinput.com/wordpress-seo-services" },
