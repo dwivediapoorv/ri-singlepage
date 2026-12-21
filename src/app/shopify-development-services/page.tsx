@@ -49,11 +49,11 @@ const reasons = [
 ];
 
 const industries = [
-  { name: "Beauty and Personal Care", project: "Clean & Conscious Care" },
-  { name: "Fashion and Apparel" },
-  { name: "Print on Demand", project: "Inavshi" },
-  { name: "Personalised Gifts", project: "Inavshi" },
-  { name: "Health and Wellness" },
+  "Beauty and Personal Care",
+  "Fashion and Apparel",
+  "Print on Demand",
+  "Personalised Gifts",
+  "Health and Wellness",
 ];
 
 const engagements = [
@@ -214,7 +214,7 @@ export default function ShopifyLanding() {
           </div>
         </section>
 
-        <section id="work" className="scroll-mt-6 bg-brand-ink py-24 text-brand-paper lg:py-32">
+        <section className="bg-brand-ink py-24 text-brand-paper lg:py-32">
           <div className="mx-auto mb-6 max-w-6xl px-6">
             <h2 className="text-base font-semibold uppercase tracking-wide text-brand-soft">Our work</h2>
           </div>
@@ -299,13 +299,8 @@ export default function ShopifyLanding() {
           </p>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {industries.map((i) => (
-              <li key={i.name} className="rounded-[28px] bg-brand-stone p-6 sm:p-8">
-                <h3 className="text-xl font-semibold sm:text-[26px] sm:leading-tight">{i.name}</h3>
-                {i.project && (
-                  <a href="#work" className="mt-3 inline-block text-base font-semibold underline underline-offset-4">
-                    See {i.project}
-                  </a>
-                )}
+              <li key={i} className="rounded-[28px] bg-brand-stone p-6 sm:p-8">
+                <h3 className="text-xl font-semibold sm:text-[26px] sm:leading-tight">{i}</h3>
               </li>
             ))}
           </ul>
