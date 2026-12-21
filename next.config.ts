@@ -1,15 +1,6 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  async redirects() {
-    return [
-      {
-        source: "/shopify",
-        destination: "/shopify-development-services",
-        permanent: true,
-      },
-    ];
-  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
