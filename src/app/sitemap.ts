@@ -1,0 +1,8 @@
+import type { MetadataRoute } from "next";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  return [
+    { url: "https://www.rareinput.com/" },
+    { url: "https://www.rareinput.com/shopify-development-services" },
+  ];
+}
