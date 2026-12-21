@@ -10,7 +10,7 @@ export default function Terms() {
     >
       <Section title="About this website">
         <p>
-          This website is run by rare Input, a web and app development agency based in Noida. It tells you about our services and lets you ask us for a quote.
+          This website is run by rare Input, a web and app development agency. It tells you about our services and lets you ask us for a quote.
         </p>
       </Section>
 
@@ -56,7 +56,7 @@ export default function Terms() {
 
       <Section title="Governing law">
         <p>
-          These terms are governed by the laws of the country where rare Input is based. Any dispute about them will be dealt with by the courts in Noida.
+          These terms are governed by the laws that apply to rare Input. Any dispute about them will be dealt with by the courts that have jurisdiction over it.
         </p>
       </Section>
 

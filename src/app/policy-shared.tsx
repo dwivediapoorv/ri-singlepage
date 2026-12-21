@@ -24,7 +24,7 @@ export function PolicyPage({
         <div className="mt-12 space-y-10">{children}</div>
       </main>
       <footer className="px-6 py-10 text-center text-base text-brand-muted">
-        © 2026 rare Input · Noida
+        © 2026 rare Input
       </footer>
     </>
   );

@@ -131,7 +131,6 @@ const jsonLd = {
       "@id": `${siteUrl}/#organization`,
       name: "rare Input",
       url: siteUrl,
-      address: { "@type": "PostalAddress", addressLocality: "Noida", addressCountry: "IN" },
       sameAs: [
         "https://www.linkedin.com/company/rareinput/",
         "https://www.instagram.com/rareinput.io",
@@ -311,7 +310,7 @@ export default function HireWooCommerceDevelopers() {
         </section>
       </main>
       <footer className="px-6 py-10 text-center text-base text-brand-muted">
-        © 2026 rare Input · Noida
+        © 2026 rare Input
       </footer>
     </>
   );

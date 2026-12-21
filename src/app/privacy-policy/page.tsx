@@ -10,7 +10,7 @@ export default function PrivacyPolicy() {
     >
       <Section title="Who we are">
         <p>
-          rare Input is a web and app development agency based in Noida. In this policy, “we”, “us” and “our” mean rare Input, and “you” means anyone who visits this website.
+          rare Input is a web and app development agency. In this policy, “we”, “us” and “our” mean rare Input, and “you” means anyone who visits this website.
         </p>
       </Section>
 
