@@ -70,6 +70,10 @@ export async function submitEnquiry(_: State, form: FormData): Promise<State> {
     data.details = `[Shopify landing page] ${data.details}`;
   } else if (source === "hire-developers") {
     data.details = `[Hire developers page] ${data.details}`;
+  } else if (source === "wordpress-services") {
+    data.details = `[WordPress services page] ${data.details}`;
+  } else if (source === "hire-wordpress-developers") {
+    data.details = `[Hire WordPress developers page] ${data.details}`;
   }
 
   // The enquiry is safe if at least one of the two receives it.
