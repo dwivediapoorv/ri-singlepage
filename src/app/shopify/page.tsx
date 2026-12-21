@@ -66,42 +66,55 @@ export default function ShopifyLanding() {
   return (
     <>
       <main>
-        <section className="mx-auto max-w-6xl px-6 pb-20 pt-20 sm:pt-28 lg:pb-28">
-          <p className="text-base font-semibold uppercase tracking-wide text-brand-muted">
-            Shopify development
-          </p>
-          <h1 className="mt-6 max-w-4xl text-balance text-5xl font-bold leading-[1.02] tracking-tight sm:text-7xl lg:text-[96px]">
-            Shopify stores built to sell.
-          </h1>
-          <p className="mt-8 max-w-xl text-xl">
-            A new store, a redesign or a move to Shopify. We build it, and you get a free quote first.
-          </p>
-          <a href="#start" className={`${cta} mt-10`}>
-            Get a free quote
-          </a>
-        </section>
-
-        <section className="pb-24 lg:pb-32">
-          <div className="mx-auto max-w-6xl px-6">
-            <h2 className={h2}>Who we help</h2>
-            <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 pb-24 pt-16 sm:pt-24 lg:grid-cols-[1.25fr_1fr] lg:pb-32">
+          <div>
+            <p className="text-base font-semibold uppercase tracking-wide text-brand-muted">
+              Shopify development
+            </p>
+            <h1 className="mt-6 text-balance text-5xl font-bold leading-[1.02] tracking-tight sm:text-7xl lg:text-[88px]">
+              Shopify stores built to sell.
+            </h1>
+            <p className="mt-8 max-w-xl text-xl">
+              A new store, a redesign or a move to Shopify. We build it, and you get a free quote first.
+            </p>
+            <a href="#start" className={`${cta} mt-10`}>
+              Get a free quote
+            </a>
+            <ul className="mt-14 flex flex-wrap gap-3">
               {audiences.map((a) => (
-                <li key={a} className="rounded-[28px] bg-brand-stone p-8 text-2xl font-bold leading-snug">
+                <li key={a} className="rounded-full bg-brand-stone px-5 py-2.5 text-base font-semibold">
                   {a}
                 </li>
               ))}
             </ul>
+          </div>
+          <div className="relative mx-auto aspect-square w-full max-w-[460px]">
+            <div aria-hidden="true" className="absolute inset-[6%] rounded-full bg-brand-coral" />
+            <Image
+              src="/c3-store.jpg"
+              alt="A Shopify store we built, shown on a phone"
+              width={600}
+              height={900}
+              priority
+              className="absolute left-1/2 top-[3%] w-[50%] -translate-x-1/2 rotate-[4deg] rounded-[28px] border-[6px] border-brand-ink"
+            />
           </div>
         </section>
 
         <section className="pb-24 lg:pb-32">
           <div className="mx-auto max-w-6xl px-6">
             <h2 className={h2}>What you get</h2>
-            <ul className="mt-12 grid gap-6 sm:grid-cols-2">
+            <ul className="mt-12 border-b border-brand-ink/20">
               {offers.map((o) => (
-                <li key={o.title} className="rounded-[28px] bg-brand-stone p-8 sm:p-10">
-                  <h3 className="text-2xl font-bold sm:text-[32px] sm:leading-tight">{o.title}</h3>
-                  <p className="mt-4 text-xl text-brand-muted">{o.text}</p>
+                <li
+                  key={o.title}
+                  className="grid gap-3 border-t border-brand-ink/20 py-8 md:grid-cols-[1fr_1.1fr] md:gap-12"
+                >
+                  <h3 className="flex items-center gap-4 text-2xl font-bold sm:text-[32px] sm:leading-tight">
+                    <span aria-hidden="true" className="size-4 shrink-0 rounded-full bg-brand-coral" />
+                    {o.title}
+                  </h3>
+                  <p className="text-xl text-brand-muted">{o.text}</p>
                 </li>
               ))}
             </ul>
@@ -109,7 +122,7 @@ export default function ShopifyLanding() {
         </section>
 
         <section className="bg-brand-ink py-24 text-brand-paper lg:py-32">
-          <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-[1fr_340px] lg:gap-24">
+          <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-24">
             <div>
               <p className="text-base font-semibold uppercase tracking-wide text-brand-soft">
                 Our work
@@ -119,30 +132,43 @@ export default function ShopifyLanding() {
                 Clean &amp; Conscious Care makes handmade personal care products. We built its custom Shopify theme to the founder&rsquo;s brief and set up 31 products. The store went live in 30 days.
               </p>
             </div>
-            <Image
-              src="/c3-store.jpg"
-              alt="The Clean & Conscious Care store on a phone, with a hero photo of handmade soap bars and hair oil"
-              width={600}
-              height={900}
-              className="mx-auto w-full max-w-[340px] rounded-[28px]"
-            />
+            <div className="relative mx-auto aspect-square w-full max-w-[520px]">
+              <div aria-hidden="true" className="absolute inset-[8%] rounded-full bg-brand-coral" />
+              <Image
+                src="/c3-store.jpg"
+                alt="The Clean & Conscious Care home page on a phone, with a photo of handmade soap bars and hair oil"
+                width={600}
+                height={900}
+                className="absolute left-[4%] top-[6%] w-[44%] -rotate-[4deg] rounded-[28px] border-[6px] border-brand-ink"
+              />
+              <Image
+                src="/c3-collection.jpg"
+                alt="The Clean & Conscious Care hair care collection on a phone, showing hair oil and shampoo bar products"
+                width={600}
+                height={900}
+                className="absolute bottom-[2%] right-[4%] w-[44%] rotate-[4deg] rounded-[28px] border-[6px] border-brand-ink"
+              />
+            </div>
           </div>
         </section>
 
         <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
           <h2 className={h2}>How it works</h2>
-          <ol className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <ol className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
             {steps.map((s, i) => (
-              <li key={s.title} className="rounded-[28px] bg-brand-ink p-8 text-brand-paper">
-                <span aria-hidden="true" className="text-6xl font-bold text-brand-coral">
+              <li key={s.title} className="border-t-2 border-brand-ink pt-6">
+                <span
+                  aria-hidden="true"
+                  className="flex size-14 items-center justify-center rounded-full bg-brand-coral text-2xl font-bold"
+                >
                   {i + 1}
                 </span>
                 <h3 className="mt-6 text-2xl font-bold">{s.title}</h3>
-                <p className="mt-3 text-xl text-brand-soft">{s.text}</p>
+                <p className="mt-3 text-xl text-brand-muted">{s.text}</p>
               </li>
             ))}
           </ol>
-          <p className="mt-10 text-xl text-brand-muted">We are a Shopify Partner.</p>
+          <p className="mt-12 text-xl font-semibold">We are a Shopify Partner.</p>
         </section>
 
         <section className="mx-auto max-w-3xl px-6 pb-24 lg:pb-32">
