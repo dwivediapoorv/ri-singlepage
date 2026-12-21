@@ -50,7 +50,10 @@ const skills = [
 ];
 
 const reasons = [
-  { title: "We Are a Shopify Partner", text: "Shopify is what we build on, every day." },
+  {
+    title: "We Are a Shopify Partner",
+    text: "rare Input is a Shopify agency and a Shopify Partner. Shopify is what we build on, every day.",
+  },
   {
     title: "One Point of Contact",
     text: "Your project manager is the person you talk to. Your developer can join your calls.",
@@ -119,6 +122,10 @@ const faqs = [
     a: "Tell us, and you can ask for a different developer.",
   },
   {
+    q: "Are your developers Shopify experts?",
+    a: "Our developers work on Shopify every day, building themes, apps and Shopify Plus stores. rare Input is a Shopify agency and a Shopify Partner.",
+  },
+  {
     q: "What can a Shopify developer do for my store?",
     a: "They build and update themes on Online Store 2.0, create custom apps and integrations, work on Shopify Plus stores and checkout, and handle speed work, fixes and updates.",
   },
@@ -173,7 +180,7 @@ export default function HireShopifyDevelopers() {
               Hire Shopify Developers for Your Store.
             </h1>
             <p className="mt-6 max-w-xl text-[17px] sm:text-lg">
-              Hire a dedicated developer, a part-time developer or a small team from rare Input. They build themes, custom apps and Shopify Plus stores, and a developer can start within a week.
+              Hire a dedicated developer, a part-time developer or a small team from rare Input, a Shopify agency in India. Our developers are Shopify experts in themes, custom apps and Shopify Plus, and one can start within a week.
             </p>
             <a href="#start" className={`${cta} mt-8`}>
               Hire a Shopify Developer
@@ -217,6 +224,9 @@ export default function HireShopifyDevelopers() {
         <section className="bg-brand-stone py-24 lg:py-32">
           <div className="mx-auto max-w-6xl px-6">
             <h2 className={h2}>What Our Shopify Developers Build</h2>
+            <p className="mt-6 max-w-xl text-[17px] sm:text-lg text-brand-muted">
+              Our Shopify experts work on every part of a store.
+            </p>
             <ul className="mt-12 grid gap-4 sm:grid-cols-2">
               {skills.map((s) => (
                 <li key={s.title} className="rounded-[28px] bg-brand-paper p-6 sm:p-8">

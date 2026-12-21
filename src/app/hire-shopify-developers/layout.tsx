@@ -3,7 +3,7 @@ import "@fontsource-variable/figtree";
 
 const title = "Hire Shopify Developers (Full-Time, Part-Time or On-Demand) | rare Input";
 const description =
-  "Hire dedicated Shopify developers from rare Input. Full-time, part-time or on-demand, for themes, custom apps, Shopify Plus and support. A developer can start within a week.";
+  "Hire Shopify developers and experts from rare Input, a Shopify agency. Full-time, part-time or on-demand, for themes, apps, Shopify Plus and support. Start within a week.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),
