@@ -215,6 +215,14 @@ export default function ShopifyLanding() {
               <p className="mt-8 max-w-xl text-[17px] sm:text-lg text-brand-soft">
                 Clean &amp; Conscious Care makes handmade personal care products. We built its custom Shopify theme to the founder&rsquo;s brief and set up 31 products. The store went live in 30 days.
               </p>
+              <figure className="mt-10 max-w-xl border-l-4 border-brand-coral pl-6">
+                <blockquote className="text-xl font-medium leading-snug sm:text-2xl">
+                  &ldquo;I make and pack everything myself, so I needed one team to handle the digital side. rare Input built our store, took it live in 30 days, and I haven&rsquo;t had to chase anyone since.&rdquo;
+                </blockquote>
+                <figcaption className="mt-4 text-base text-brand-soft">
+                  <span className="font-semibold text-brand-paper">Charu Varshney</span>, Founder, Clean &amp; Conscious Care
+                </figcaption>
+              </figure>
             </div>
             <div className="relative mx-auto aspect-square w-full max-w-[520px]">
               <div aria-hidden="true" className="absolute inset-[8%] rounded-full bg-brand-coral" />
