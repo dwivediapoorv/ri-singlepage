@@ -80,6 +80,34 @@ export async function submitEnquiry(_: State, form: FormData): Promise<State> {
     data.details = `[Mobile app services page] ${data.details}`;
   } else if (source === "shopify-migration") {
     data.details = `[Shopify migration page] ${data.details}`;
+  } else if (source === "speed-optimization") {
+    data.details = `[Speed optimization page] ${data.details}`;
+  } else if (source === "local-seo") {
+    data.details = `[Local SEO page] ${data.details}`;
+  } else if (source === "technical-seo") {
+    data.details = `[Technical SEO page] ${data.details}`;
+  } else if (source === "on-page-seo") {
+    data.details = `[On-page SEO page] ${data.details}`;
+  } else if (source === "shopify-seo") {
+    data.details = `[Shopify SEO page] ${data.details}`;
+  } else if (source === "ecommerce-seo") {
+    data.details = `[Ecommerce SEO page] ${data.details}`;
+  } else if (source === "content-writing") {
+    data.details = `[Content writing page] ${data.details}`;
+  } else if (source === "google-ads") {
+    data.details = `[Google Ads page] ${data.details}`;
+  } else if (source === "meta-ads") {
+    data.details = `[Meta ads page] ${data.details}`;
+  } else if (source === "email-marketing") {
+    data.details = `[Email marketing page] ${data.details}`;
+  } else if (source === "cro") {
+    data.details = `[Conversion rate optimization page] ${data.details}`;
+  } else if (source === "wordpress-seo") {
+    data.details = `[WordPress SEO page] ${data.details}`;
+  } else if (source === "woocommerce-seo") {
+    data.details = `[WooCommerce SEO page] ${data.details}`;
+  } else if (source === "accessibility") {
+    data.details = `[Accessibility page] ${data.details}`;
   } else if (source === "website-services") {
     data.details = `[Website services page] ${data.details}`;
   } else if (source === "woocommerce-services") {

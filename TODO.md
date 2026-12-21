@@ -17,3 +17,5 @@
 - [ ] Each new page needs Ahrefs keyword research first, then a sitemap entry.
 - [ ] New service pages (`/ai-automation-services`, `/mobile-app-development-services`, `/shopify-migration-services`): link them with the other service pages, and do Ahrefs keyword research to refine their copy.
 - [ ] Next phase: pages for services that sell alongside development and marketing, such as technical SEO / Shopify SEO, website speed optimization, and website maintenance and support plans.
+- [ ] Link-up and keyword research for the 14 marketing and add-on service pages: speed optimization, local SEO, technical SEO, on-page SEO, Shopify SEO, ecommerce SEO, content and blog writing, Google Ads, Meta ads, email marketing, conversion rate optimization, WordPress SEO, WooCommerce SEO, website accessibility. Check Ahrefs for overlap between the SEO pages (Shopify, WooCommerce, WordPress, ecommerce and technical SEO are close) so they do not compete with each other.
+- [ ] Review the claims on the add-on pages (for example "we work with Shopify, WooCommerce and other platforms") and the accessibility page's legal wording before promoting them.
