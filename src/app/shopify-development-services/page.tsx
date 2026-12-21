@@ -271,19 +271,22 @@ export default function ShopifyLanding() {
           </div>
         </section>
 
-        <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
+        <section className="mx-auto grid max-w-6xl gap-12 px-6 py-24 lg:grid-cols-[1fr_1.2fr] lg:gap-20 lg:py-32">
           <h2 className={h2}>How it works</h2>
-          <ol className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+          <ol>
             {steps.map((s, i) => (
-              <li key={s.title} className="border-t-2 border-brand-ink pt-6">
+              <li key={s.title} className={`relative pl-20 ${i < steps.length - 1 ? "pb-12" : ""}`}>
+                {i < steps.length - 1 && (
+                  <span aria-hidden="true" className="absolute left-[27px] top-14 bottom-0 w-0.5 bg-brand-ink/20" />
+                )}
                 <span
                   aria-hidden="true"
-                  className="flex size-14 items-center justify-center rounded-full bg-brand-coral text-2xl font-bold"
+                  className="absolute left-0 top-0 flex size-14 items-center justify-center rounded-full bg-brand-coral text-2xl font-bold"
                 >
                   {i + 1}
                 </span>
-                <h3 className="mt-6 text-xl font-semibold">{s.title}</h3>
-                <p className="mt-3 text-[17px] sm:text-lg text-brand-muted">{s.text}</p>
+                <h3 className="pt-3 text-xl font-semibold sm:text-[26px] sm:leading-tight">{s.title}</h3>
+                <p className="mt-2 max-w-md text-[17px] text-brand-muted sm:text-lg">{s.text}</p>
               </li>
             ))}
           </ol>
