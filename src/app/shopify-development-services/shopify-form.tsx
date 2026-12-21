@@ -6,7 +6,15 @@ import { submitEnquiry, type State } from "../contact/actions";
 const field =
   "mt-2 w-full rounded-xl border border-brand-ink bg-brand-paper px-4 py-3 text-base outline-none focus:ring-2 focus:ring-brand-ink focus:ring-offset-2 focus:ring-offset-brand-paper";
 
-export default function ShopifyForm() {
+export default function ShopifyForm({
+  source = "shopify-landing",
+  detailsLabel = "Tell us about your store",
+  buttonText = "Get a free quote",
+}: {
+  source?: string;
+  detailsLabel?: string;
+  buttonText?: string;
+}) {
   const [state, action, pending] = useActionState<State, FormData>(submitEnquiry, {
     status: "idle",
   });
@@ -21,7 +29,7 @@ export default function ShopifyForm() {
 
   return (
     <form action={action} className="space-y-6">
-      <input type="hidden" name="source" value="shopify-landing" />
+      <input type="hidden" name="source" value={source} />
       <label className="block text-base font-semibold">
         Name
         <input name="name" required maxLength={100} autoComplete="name" defaultValue={state.values?.name} className={`${field} font-normal`} />
@@ -31,7 +39,7 @@ export default function ShopifyForm() {
         <input name="email" type="email" required maxLength={200} autoComplete="email" defaultValue={state.values?.email} className={`${field} font-normal`} />
       </label>
       <label className="block text-base font-semibold">
-        Tell us about your store
+        {detailsLabel}
         <textarea name="details" required maxLength={3000} rows={5} defaultValue={state.values?.details} className={`${field} font-normal`} />
       </label>
       <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
@@ -43,7 +51,7 @@ export default function ShopifyForm() {
         disabled={pending}
         className="w-full rounded-full bg-brand-coral px-8 py-4 text-base font-semibold text-brand-ink transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-ink disabled:opacity-50"
       >
-        {pending ? "Sending..." : "Get a free quote"}
+        {pending ? "Sending..." : buttonText}
       </button>
     </form>
   );
