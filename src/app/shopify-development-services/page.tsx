@@ -150,7 +150,7 @@ export default function ShopifyLanding() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
       <main>
-        <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 pb-20 pt-12 sm:pt-14 lg:grid-cols-[1.25fr_1fr] lg:gap-x-12 lg:gap-y-10 lg:pb-28">
+        <section className="mx-auto grid min-h-svh max-w-6xl content-center items-center gap-12 px-6 py-12 lg:grid-cols-[1.25fr_1fr] lg:gap-x-12 lg:gap-y-10">
           <div>
             <p className="text-base font-semibold uppercase tracking-wide text-brand-muted">
               Shopify development company
