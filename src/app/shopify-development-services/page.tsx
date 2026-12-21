@@ -15,45 +15,45 @@ const audiences = [
 
 const services = [
   {
-    title: "Custom Shopify development",
+    title: "Custom Shopify Development",
     text: "Custom Shopify development built around how you sell. Filters, bundles, upsells, wishlists and the features your store needs, made to fit your brand and not a template.",
   },
   {
-    title: "Shopify website design services",
+    title: "Shopify Website Design Services",
     text: "Shopify website design that looks right on a phone and makes buying easy. We design the pages first, then build exactly what you approved.",
   },
   {
-    title: "Shopify theme development",
+    title: "Shopify Theme Development",
     text: "Shopify theme development from scratch. A custom theme made for your brand, with sections you can edit yourself in the theme editor.",
   },
   {
-    title: "Shopify custom app development",
+    title: "Shopify Custom App Development",
     text: "Shopify custom app development for the things off-the-shelf apps don't do. We build apps and integrations that fit how your business works.",
   },
   {
-    title: "Shopify Plus development",
+    title: "Shopify Plus Development",
     text: "Shopify Plus development for larger stores, including custom checkout work and integrations with the tools you already use.",
   },
   {
-    title: "Shopify migration services",
+    title: "Shopify Migration Services",
     text: "Moving from WordPress, WooCommerce or Magento? We move your products, pages and content to Shopify and set the store up to sell from day one.",
   },
 ];
 
 const reasons = [
-  { title: "We are a Shopify Partner", text: "Shopify is what we build on, every day." },
-  { title: "One team, start to finish", text: "The same people design, build and launch your store." },
-  { title: "A clear quote first", text: "You get a price and a launch date before you commit." },
-  { title: "We stay after launch", text: "Fixes, updates and new features whenever you need them." },
+  { title: "We Are a Shopify Partner", text: "Shopify is what we build on, every day." },
+  { title: "One Team, Start to Finish", text: "The same people design, build and launch your store." },
+  { title: "A Clear Quote First", text: "You get a price and a launch date before you commit." },
+  { title: "We Stay After Launch", text: "Fixes, updates and new features whenever you need them." },
 ];
 
 const engagements = [
   {
-    title: "A project",
+    title: "A Project",
     text: "You have a store to build, redesign or move. We agree the scope, send a quote and a launch date, and deliver it.",
   },
   {
-    title: "A dedicated developer",
+    title: "A Dedicated Developer",
     text: "You want a Shopify developer working with you every month. Hire a dedicated Shopify developer for ongoing features, fixes and improvements.",
   },
 ];
@@ -156,7 +156,7 @@ export default function ShopifyLanding() {
               Shopify development company
             </p>
             <h1 className="mt-5 text-balance text-[40px] font-bold leading-[1.05] tracking-tight sm:text-5xl lg:text-[56px]">
-              Shopify development services built to sell.
+              Shopify Development Services Built to Sell.
             </h1>
             <p className="mt-6 max-w-xl text-[17px] sm:text-lg">
               rare Input is a Shopify development agency. Our custom Shopify development services cover store design, themes, apps, Shopify Plus and migration. You get a free quote first.
@@ -187,7 +187,7 @@ export default function ShopifyLanding() {
 
         <section className="pb-24 lg:pb-32">
           <div className="mx-auto max-w-6xl px-6">
-            <h2 className={h2}>Our Shopify development services</h2>
+            <h2 className={h2}>Our Shopify Development Services</h2>
             <ul className="mt-12 border-b border-brand-ink/20">
               {services.map((o) => (
                 <li
@@ -211,7 +211,7 @@ export default function ShopifyLanding() {
               <p className="text-base font-semibold uppercase tracking-wide text-brand-soft">
                 Our work
               </p>
-              <h2 className={`${h2} mt-6`}>A store made for a small-batch care brand.</h2>
+              <h2 className={`${h2} mt-6`}>A Store Made for a Small-Batch Care Brand.</h2>
               <p className="mt-8 max-w-xl text-[17px] sm:text-lg text-brand-soft">
                 Clean &amp; Conscious Care makes handmade personal care products. We built its custom Shopify theme to the founder&rsquo;s brief and set up 31 products. The store went live in 30 days.
               </p>
@@ -237,7 +237,7 @@ export default function ShopifyLanding() {
         </section>
 
         <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
-          <h2 className={h2}>Why choose our Shopify development agency</h2>
+          <h2 className={h2}>Why Choose Our Shopify Development Agency</h2>
           <ul className="mt-12 grid gap-x-12 gap-y-10 sm:grid-cols-2">
             {reasons.map((r) => (
               <li key={r.title} className="border-t-2 border-brand-ink pt-6">
@@ -253,7 +253,7 @@ export default function ShopifyLanding() {
 
         <section className="bg-brand-stone py-24 lg:py-32">
           <div className="mx-auto max-w-6xl px-6">
-            <h2 className={h2}>Hire Shopify developers</h2>
+            <h2 className={h2}>Hire Shopify Developers</h2>
             <p className="mt-6 max-w-2xl text-[17px] sm:text-lg text-brand-muted">
               Hire a Shopify developer for one project, or for every month. You choose how we work together.
             </p>
@@ -272,7 +272,7 @@ export default function ShopifyLanding() {
         </section>
 
         <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
-          <h2 className={`${h2} md:mx-auto md:text-center`}>How it works</h2>
+          <h2 className={`${h2} md:mx-auto md:text-center`}>How It Works</h2>
           <ol className="relative mt-12 md:mt-16">
             {steps.map((s, i) => {
               const left = i % 2 === 0;
@@ -317,7 +317,7 @@ export default function ShopifyLanding() {
         </section>
 
         <section className="mx-auto max-w-3xl px-6 pb-24 lg:pb-32">
-          <h2 className={h2}>Shopify development FAQs</h2>
+          <h2 className={h2}>Shopify Development FAQs</h2>
           <div className="mt-12 divide-y divide-brand-ink/20 border-y border-brand-ink/20">
             {faqs.map((f) => (
               <details key={f.q} className="group py-6">
@@ -336,7 +336,7 @@ export default function ShopifyLanding() {
         <section id="start" className="border-y border-brand-ink/10 bg-brand-stone py-24 lg:py-32">
           <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-2 lg:items-center lg:gap-24">
             <div>
-              <h2 className={h2}>Get your free quote.</h2>
+              <h2 className={h2}>Get Your Free Quote.</h2>
               <p className="mt-6 max-w-md text-[17px] sm:text-lg text-brand-muted">
                 Tell us what you sell and what you need. We will reply with a price and a launch date.
               </p>
