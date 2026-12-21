@@ -213,7 +213,7 @@ export default function ShopifyLanding() {
               </p>
               <h2 className={`${h2} mt-6`}>A Store Made for a Small-Batch Care Brand.</h2>
               <p className="mt-8 max-w-xl text-[17px] sm:text-lg text-brand-soft">
-                Clean &amp; Conscious Care makes handmade personal care products. We built its custom Shopify theme to the founder&rsquo;s brief and set up 31 products. The store went live in 30 days.
+                Clean &amp; Conscious Care makes handmade personal care products. We built its custom Shopify theme to the founder&rsquo;s brief. The store went live in 30 days.
               </p>
               <figure className="mt-10 max-w-xl border-l-4 border-brand-coral pl-6">
                 <blockquote className="text-xl font-medium leading-snug sm:text-2xl">
