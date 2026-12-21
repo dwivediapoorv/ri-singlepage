@@ -1,7 +1,17 @@
+import Image from "next/image";
 import ShopifyForm from "./shopify-form";
 
 const cta =
   "inline-block rounded-full bg-brand-coral px-8 py-4 text-base font-semibold text-brand-ink transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-ink";
+
+const h2 = "max-w-3xl text-balance text-4xl font-bold tracking-tight sm:text-[56px] sm:leading-[1.05]";
+
+const audiences = [
+  "Launching your first store",
+  "Redesigning your current store",
+  "Moving to Shopify from another platform",
+  "Fixing speed, search or checkout problems",
+];
 
 const offers = [
   {
@@ -9,31 +19,54 @@ const offers = [
     text: "Products, collections, payments, shipping, tax and your domain, all set up and tested before launch.",
   },
   {
-    title: "A custom theme",
-    text: "A design made for your brand. It looks right on a phone, loads fast and is easy for you to edit.",
+    title: "A theme made for your brand",
+    text: "Custom design that looks right on a phone, loads fast and is easy for you to edit yourself.",
   },
   {
-    title: "Features you need",
+    title: "The features you need",
     text: "Filters, menus, bundles, upsells, wishlists and the apps your store depends on, working together.",
   },
   {
-    title: "Faster and easier to find",
-    text: "We tune speed and search so more people find your store and more of them buy.",
+    title: "Easier to find",
+    text: "Speed and search groundwork built in from day one, so people can find your products.",
   },
 ];
 
 const steps = [
   { title: "Talk", text: "You tell us about your products and your customers." },
-  { title: "Design", text: "We show you how the store will look and feel." },
-  { title: "Build", text: "We build it on Shopify and test every page." },
+  { title: "Quote", text: "You get a free quote and a launch date before you commit." },
+  { title: "Build", text: "We design and build it on Shopify, and test every page." },
   { title: "Launch", text: "We go live together, and stay close for what comes next." },
+];
+
+const faqs = [
+  {
+    q: "How much does it cost?",
+    a: "It depends on what your store needs. Tell us about it and we will send a free quote, so you know the price before you commit.",
+  },
+  {
+    q: "How long does it take?",
+    a: "It depends on the project. You get a launch date with your quote. One recent store went live in 30 days.",
+  },
+  {
+    q: "Can you move my store from another platform?",
+    a: "Yes. We move your products and pages to Shopify and set up your store so you can sell from day one.",
+  },
+  {
+    q: "Who owns the store?",
+    a: "You do. The store, your content and your customer details belong to you.",
+  },
+  {
+    q: "What happens after launch?",
+    a: "We stay close. You can ask us for fixes, updates and new features whenever you need them.",
+  },
 ];
 
 export default function ShopifyLanding() {
   return (
     <>
       <main>
-        <section className="mx-auto max-w-6xl px-6 pb-24 pt-20 sm:pt-28 lg:pb-32">
+        <section className="mx-auto max-w-6xl px-6 pb-20 pt-20 sm:pt-28 lg:pb-28">
           <p className="text-base font-semibold uppercase tracking-wide text-brand-muted">
             Shopify development
           </p>
@@ -41,18 +74,29 @@ export default function ShopifyLanding() {
             Shopify stores built to sell.
           </h1>
           <p className="mt-8 max-w-xl text-xl">
-            We build beautiful Shopify stores for businesses, from first idea to launch day.
+            A new store, a redesign or a move to Shopify. We build it, and you get a free quote first.
           </p>
           <a href="#start" className={`${cta} mt-10`}>
-            Start a project
+            Get a free quote
           </a>
         </section>
 
-        <section className="bg-brand-stone/0 pb-24 lg:pb-32">
+        <section className="pb-24 lg:pb-32">
           <div className="mx-auto max-w-6xl px-6">
-            <h2 className="max-w-2xl text-balance text-4xl font-bold tracking-tight sm:text-[56px] sm:leading-[1.05]">
-              What you get
-            </h2>
+            <h2 className={h2}>Who we help</h2>
+            <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {audiences.map((a) => (
+                <li key={a} className="rounded-[28px] bg-brand-stone p-8 text-2xl font-bold leading-snug">
+                  {a}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section className="pb-24 lg:pb-32">
+          <div className="mx-auto max-w-6xl px-6">
+            <h2 className={h2}>What you get</h2>
             <ul className="mt-12 grid gap-6 sm:grid-cols-2">
               {offers.map((o) => (
                 <li key={o.title} className="rounded-[28px] bg-brand-stone p-8 sm:p-10">
@@ -65,42 +109,74 @@ export default function ShopifyLanding() {
         </section>
 
         <section className="bg-brand-ink py-24 text-brand-paper lg:py-32">
-          <div className="mx-auto max-w-6xl px-6">
-            <h2 className="max-w-2xl text-balance text-4xl font-bold tracking-tight sm:text-[56px] sm:leading-[1.05]">
-              How it works
-            </h2>
-            <ol className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-              {steps.map((s, i) => (
-                <li key={s.title} className="rounded-[28px] bg-brand-panel p-8">
-                  <span aria-hidden="true" className="text-6xl font-bold text-brand-coral">
-                    {i + 1}
-                  </span>
-                  <h3 className="mt-6 text-2xl font-bold">{s.title}</h3>
-                  <p className="mt-3 text-xl text-brand-soft">{s.text}</p>
-                </li>
-              ))}
-            </ol>
-            <p className="mt-12 text-xl text-brand-soft">We are a Shopify Partner.</p>
+          <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-[1fr_340px] lg:gap-24">
+            <div>
+              <p className="text-base font-semibold uppercase tracking-wide text-brand-soft">
+                Our work
+              </p>
+              <h2 className={`${h2} mt-6`}>A store made for a small-batch care brand.</h2>
+              <p className="mt-8 max-w-xl text-xl text-brand-soft">
+                Clean &amp; Conscious Care makes handmade personal care products. We built its custom Shopify theme to the founder&rsquo;s brief and set up 31 products. The store went live in 30 days.
+              </p>
+            </div>
+            <Image
+              src="/c3-store.jpg"
+              alt="The Clean & Conscious Care store on a phone, with a hero photo of handmade soap bars and hair oil"
+              width={600}
+              height={900}
+              className="mx-auto w-full max-w-[340px] rounded-[28px]"
+            />
           </div>
         </section>
 
-        <section id="start" className="mx-auto max-w-6xl scroll-mt-8 px-6 py-24 lg:py-32">
-          <div className="grid gap-12 lg:grid-cols-2 lg:gap-24">
+        <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
+          <h2 className={h2}>How it works</h2>
+          <ol className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {steps.map((s, i) => (
+              <li key={s.title} className="rounded-[28px] bg-brand-ink p-8 text-brand-paper">
+                <span aria-hidden="true" className="text-6xl font-bold text-brand-coral">
+                  {i + 1}
+                </span>
+                <h3 className="mt-6 text-2xl font-bold">{s.title}</h3>
+                <p className="mt-3 text-xl text-brand-soft">{s.text}</p>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-10 text-xl text-brand-muted">We are a Shopify Partner.</p>
+        </section>
+
+        <section className="mx-auto max-w-3xl px-6 pb-24 lg:pb-32">
+          <h2 className={h2}>Questions</h2>
+          <div className="mt-12 divide-y divide-brand-ink/20 border-y border-brand-ink/20">
+            {faqs.map((f) => (
+              <details key={f.q} className="group py-6">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-2xl font-bold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-ink [&::-webkit-details-marker]:hidden">
+                  {f.q}
+                  <span aria-hidden="true" className="text-3xl transition-transform group-open:rotate-45">
+                    +
+                  </span>
+                </summary>
+                <p className="mt-4 text-xl text-brand-muted">{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
+        <section id="start" className="bg-brand-stone py-24 lg:py-32">
+          <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-2 lg:gap-24">
             <div>
-              <h2 className="text-balance text-4xl font-bold tracking-tight sm:text-[56px] sm:leading-[1.05]">
-                Tell us about your store.
-              </h2>
+              <h2 className={h2}>Get your free quote.</h2>
               <p className="mt-6 max-w-md text-xl text-brand-muted">
-                Share a few words about what you sell. We will reply with next steps.
+                Tell us what you sell and what you need. We will reply with a price and a launch date.
               </p>
             </div>
-            <div className="rounded-[28px] bg-brand-stone p-8 sm:p-10">
+            <div className="rounded-[28px] bg-brand-paper p-8 sm:p-10">
               <ShopifyForm />
             </div>
           </div>
         </section>
       </main>
-      <footer className="px-6 pb-10 text-center text-base text-brand-muted">
+      <footer className="px-6 py-10 text-center text-base text-brand-muted">
         © 2026 rare Input · Noida, India
       </footer>
     </>
