@@ -272,37 +272,44 @@ export default function ShopifyLanding() {
         </section>
 
         <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
-          <h2 className={h2}>How it works</h2>
+          <h2 className={`${h2} md:mx-auto md:text-center`}>How it works</h2>
           <ol className="relative mt-12 md:mt-16">
-            <span aria-hidden="true" className="absolute bottom-6 left-[27px] top-6 hidden w-0.5 bg-brand-ink/20 md:left-1/2 md:-ml-px md:block" />
             {steps.map((s, i) => {
               const left = i % 2 === 0;
               const last = i === steps.length - 1;
               return (
                 <li
                   key={s.title}
-                  className={`relative pl-20 md:w-1/2 ${last ? "" : "pb-12 md:pb-16"} ${
-                    left ? "md:mr-auto md:pl-0 md:pr-16 md:text-right" : "md:ml-auto md:pl-16"
+                  className={`relative pl-20 md:w-1/2 ${last ? "" : "pb-8 md:pb-10"} ${
+                    left ? "md:mr-auto md:pl-0 md:pr-16" : "md:ml-auto md:pl-16"
                   }`}
                 >
                   {!last && (
                     <span
                       aria-hidden="true"
-                      className="absolute bottom-0 left-[27px] top-14 w-0.5 bg-brand-ink/20 md:hidden"
+                      className={`absolute left-[27px] top-[28px] h-full w-0.5 bg-brand-ink/25 ${
+                        left ? "md:left-auto md:right-0 md:translate-x-1/2" : "md:left-0 md:-translate-x-1/2"
+                      }`}
                     />
                   )}
                   <span
                     aria-hidden="true"
-                    className={`absolute top-0 flex size-14 items-center justify-center rounded-full bg-brand-coral text-2xl font-bold left-0 ${
+                    className={`absolute top-0 z-10 flex size-14 items-center justify-center rounded-full bg-brand-coral text-2xl font-bold left-0 ${
                       left ? "md:left-auto md:right-0 md:translate-x-1/2" : "md:-translate-x-1/2"
                     }`}
                   >
                     {i + 1}
                   </span>
-                  <h3 className="pt-3 text-xl font-semibold sm:text-[26px] sm:leading-tight">{s.title}</h3>
-                  <p className={`mt-2 max-w-md text-[17px] text-brand-muted sm:text-lg ${left ? "md:ml-auto" : ""}`}>
-                    {s.text}
-                  </p>
+                  <span
+                    aria-hidden="true"
+                    className={`absolute top-[27px] hidden h-0.5 w-9 bg-brand-ink/25 md:block ${
+                      left ? "right-[28px]" : "left-[28px]"
+                    }`}
+                  />
+                  <div className="rounded-[28px] bg-brand-stone p-6 sm:p-8">
+                    <h3 className="text-xl font-semibold sm:text-[26px] sm:leading-tight">{s.title}</h3>
+                    <p className="mt-2 text-[17px] text-brand-muted sm:text-lg">{s.text}</p>
+                  </div>
                 </li>
               );
             })}
