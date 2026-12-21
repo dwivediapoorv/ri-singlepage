@@ -8,3 +8,10 @@
 - [ ] Keyword research (Ahrefs) for the WordPress and WooCommerce pages, then update their copy, titles and descriptions to match. Pages: `/wordpress-development-services`, `/hire-wordpress-developers`, `/woocommerce-development-services`, `/hire-woocommerce-developers`. For now they target the obvious keywords (WordPress development services, hire WordPress developers, WooCommerce development services, hire WooCommerce developers).
 - [ ] Website development page (`/website-development-services`): link it with the other service pages, and do Ahrefs keyword research for it (currently targets the obvious "website development services").
 - [ ] Make `sitemap.ts` automatic (read the page folders, with an exclusion rule for private pages) so new pages do not need a manual entry. Also consider adding last-modified dates.
+
+## Next phase: more service pages
+- [ ] AI automation and AI agents (automations and chatbots for business workflows).
+- [ ] Mobile app development (Flutter apps).
+- [ ] Shopify migration (moving stores from WooCommerce, Magento or a custom-built site).
+- [ ] Services that sell alongside development, plus marketing services (for example Shopify and technical SEO, website speed optimization, website maintenance and support plans).
+- [ ] Each new page needs Ahrefs keyword research first, then a sitemap entry.
