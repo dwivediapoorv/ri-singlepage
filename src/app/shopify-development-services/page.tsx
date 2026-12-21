@@ -48,6 +48,14 @@ const reasons = [
   { title: "We Stay After Launch", text: "Fixes, updates and new features whenever you need them." },
 ];
 
+const industries = [
+  { name: "Beauty and Personal Care", project: "Clean & Conscious Care" },
+  { name: "Fashion and Apparel" },
+  { name: "Print on Demand", project: "Inavshi" },
+  { name: "Personalised Gifts", project: "Inavshi" },
+  { name: "Health and Wellness" },
+];
+
 const engagements = [
   {
     title: "A Project",
@@ -206,7 +214,7 @@ export default function ShopifyLanding() {
           </div>
         </section>
 
-        <section className="bg-brand-ink py-24 text-brand-paper lg:py-32">
+        <section id="work" className="scroll-mt-6 bg-brand-ink py-24 text-brand-paper lg:py-32">
           <div className="mx-auto mb-6 max-w-6xl px-6">
             <h2 className="text-base font-semibold uppercase tracking-wide text-brand-soft">Our work</h2>
           </div>
@@ -282,6 +290,25 @@ export default function ShopifyLanding() {
             </div>
           </div>
           </WorkCarousel>
+        </section>
+
+        <section className="mx-auto max-w-6xl px-6 pt-24 lg:pt-32">
+          <h2 className={h2}>Shopify Development for Your Industry</h2>
+          <p className="mt-6 max-w-xl text-[17px] sm:text-lg text-brand-muted">
+            We have worked with brands in these industries.
+          </p>
+          <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {industries.map((i) => (
+              <li key={i.name} className="rounded-[28px] bg-brand-stone p-6 sm:p-8">
+                <h3 className="text-xl font-semibold sm:text-[26px] sm:leading-tight">{i.name}</h3>
+                {i.project && (
+                  <a href="#work" className="mt-3 inline-block text-base font-semibold underline underline-offset-4">
+                    See {i.project}
+                  </a>
+                )}
+              </li>
+            ))}
+          </ul>
         </section>
 
         <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
