@@ -150,29 +150,22 @@ export default function ShopifyLanding() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
       <main>
-        <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 pb-24 pt-16 sm:pt-24 lg:grid-cols-[1.25fr_1fr] lg:pb-32">
+        <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 pb-20 pt-12 sm:pt-14 lg:grid-cols-[1.25fr_1fr] lg:gap-x-12 lg:gap-y-10 lg:pb-28">
           <div>
             <p className="text-base font-semibold uppercase tracking-wide text-brand-muted">
               Shopify development company
             </p>
-            <h1 className="mt-6 text-balance text-5xl font-bold leading-[1.02] tracking-tight sm:text-7xl lg:text-[72px]">
+            <h1 className="mt-5 text-balance text-5xl font-bold leading-[1.02] tracking-tight sm:text-6xl lg:text-[60px]">
               Shopify development services built to sell.
             </h1>
-            <p className="mt-8 max-w-xl text-xl">
+            <p className="mt-6 max-w-xl text-xl">
               rare Input is a Shopify development agency. Our custom Shopify development services cover store design, themes, apps, Shopify Plus and migration. You get a free quote first.
             </p>
-            <a href="#start" className={`${cta} mt-10`}>
+            <a href="#start" className={`${cta} mt-8`}>
               Get a free quote
             </a>
-            <ul className="mt-14 flex flex-wrap gap-3">
-              {audiences.map((a) => (
-                <li key={a} className="rounded-full bg-brand-stone px-5 py-2.5 text-base font-semibold">
-                  {a}
-                </li>
-              ))}
-            </ul>
           </div>
-          <div className="relative mx-auto aspect-square w-full max-w-[460px]">
+          <div className="relative mx-auto aspect-square w-full max-w-[400px]">
             <div aria-hidden="true" className="absolute inset-[6%] rounded-full bg-brand-coral" />
             <Image
               src="/c3-store.jpg"
@@ -183,6 +176,13 @@ export default function ShopifyLanding() {
               className="absolute left-1/2 top-[3%] w-[50%] -translate-x-1/2 rotate-[4deg] rounded-[28px] border-[6px] border-brand-ink"
             />
           </div>
+          <ul className="flex flex-wrap gap-3 lg:col-span-2">
+            {audiences.map((a) => (
+              <li key={a} className="rounded-full bg-brand-stone px-5 py-2.5 text-base font-semibold">
+                {a}
+              </li>
+            ))}
+          </ul>
         </section>
 
         <section className="pb-24 lg:pb-32">
