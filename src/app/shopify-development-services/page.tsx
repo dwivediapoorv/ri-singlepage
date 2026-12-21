@@ -207,18 +207,18 @@ export default function ShopifyLanding() {
         </section>
 
         <section className="bg-brand-ink py-24 text-brand-paper lg:py-32">
+          <div className="mx-auto mb-6 max-w-6xl px-6">
+            <h2 className="text-base font-semibold uppercase tracking-wide text-brand-soft">Our work</h2>
+          </div>
           <WorkCarousel labels={["Clean & Conscious Care", "Inavshi"]}>
           <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-24">
             <div>
-              <p className="text-base font-semibold uppercase tracking-wide text-brand-soft">
-                Our work
-              </p>
-              <h2 className={`${h2} mt-6`}>A Store Made for a Small-Batch Care Brand.</h2>
-              <p className="mt-8 max-w-xl text-[17px] sm:text-lg text-brand-soft">
+              <h3 className={h2}>A Store Made for a Small-Batch Care Brand.</h3>
+              <p className="mt-6 max-w-xl text-[17px] sm:text-lg text-brand-soft">
                 Clean &amp; Conscious Care makes handmade personal care products. We built its custom Shopify theme to the founder&rsquo;s brief. The store went live in 30 days.
               </p>
               <figure className="mt-10 max-w-xl border-l-4 border-brand-coral pl-6">
-                <blockquote className="text-xl font-medium leading-snug sm:text-2xl">
+                <blockquote className="text-lg font-medium leading-snug sm:text-xl">
                   &ldquo;I make and pack everything myself, so I needed one team to handle the digital side. rare Input built our store, took it live in 30 days, and I haven&rsquo;t had to chase anyone since.&rdquo;
                 </blockquote>
                 <figcaption className="mt-4 text-base text-brand-soft">
@@ -247,7 +247,7 @@ export default function ShopifyLanding() {
           <div className="mx-auto max-w-6xl px-6 lg:mt-24">
             <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-24 lg:border-t lg:border-brand-paper/15 lg:pt-16">
               <div>
-                <h3 className="text-balance text-2xl font-semibold leading-tight sm:text-[32px]">
+                <h3 className={h2}>
                   A Custom Website for a Print‑on‑Demand Brand
                 </h3>
                 <p className="mt-6 max-w-xl text-[17px] sm:text-lg text-brand-soft">
