@@ -1,7 +1,7 @@
 import Image from "next/image";
 import ShopifyForm from "./shopify-form";
 import WorkCarousel from "./work-carousel";
-import MigrationTimeline from "./migration-timeline";
+import StepTimeline from "./step-timeline";
 
 const cta =
   "inline-block rounded-full bg-brand-coral px-8 py-4 text-base font-semibold text-brand-ink transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-ink";
@@ -413,7 +413,15 @@ export default function ShopifyLanding() {
             <p className="mt-6 max-w-2xl text-[17px] sm:text-lg text-brand-soft">
               Moving from WordPress, WooCommerce or Magento is more than copying products. We plan it first, so launch day is calm.
             </p>
-            <MigrationTimeline steps={migrationSteps} />
+            <ol className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+              {migrationSteps.map((x, n) => (
+                <li key={x.title} className="border-t border-brand-paper/30 pt-6">
+                  <span className="text-5xl font-bold text-brand-coral">{n + 1}</span>
+                  <h3 className="mt-4 text-xl font-semibold">{x.title}</h3>
+                  <p className="mt-3 text-[17px] text-brand-soft">{x.text}</p>
+                </li>
+              ))}
+            </ol>
           </div>
         </section>
 
@@ -440,47 +448,7 @@ export default function ShopifyLanding() {
         <section className="bg-brand-stone">
           <div className="mx-auto flex min-h-svh max-w-6xl flex-col justify-center px-6 py-12">
           <h2 className={`${h2} md:mx-auto md:text-center`}>How It Works</h2>
-          <ol className="relative mt-10 md:mt-12">
-            {steps.map((s, i) => {
-              const left = i % 2 === 0;
-              const last = i === steps.length - 1;
-              return (
-                <li
-                  key={s.title}
-                  className={`relative pl-16 md:w-1/2 ${last ? "" : "pb-5 md:pb-6"} ${
-                    left ? "md:mr-auto md:pl-0 md:pr-12" : "md:ml-auto md:pl-12"
-                  }`}
-                >
-                  {!last && (
-                    <span
-                      aria-hidden="true"
-                      className={`absolute left-[23px] top-[24px] h-full w-0.5 bg-brand-ink/25 ${
-                        left ? "md:left-auto md:right-0 md:translate-x-1/2" : "md:left-0 md:-translate-x-1/2"
-                      }`}
-                    />
-                  )}
-                  <span
-                    aria-hidden="true"
-                    className={`grow-on-scroll absolute top-0 z-10 flex size-12 items-center justify-center rounded-full bg-brand-coral text-xl font-bold left-0 ${
-                      left ? "md:left-auto md:right-0 md:translate-x-1/2" : "md:-translate-x-1/2"
-                    }`}
-                  >
-                    {i + 1}
-                  </span>
-                  <span
-                    aria-hidden="true"
-                    className={`absolute top-[23px] hidden h-0.5 w-6 bg-brand-ink/25 md:block ${
-                      left ? "right-[24px]" : "left-[24px]"
-                    }`}
-                  />
-                  <div className="rounded-3xl bg-brand-paper p-5 sm:p-6">
-                    <h3 className="text-lg font-semibold sm:text-[22px] sm:leading-tight">{s.title}</h3>
-                    <p className="mt-1.5 text-base text-brand-muted sm:text-[17px]">{s.text}</p>
-                  </div>
-                </li>
-              );
-            })}
-          </ol>
+          <StepTimeline steps={steps} tone="light" id="how-step" />
           </div>
         </section>
 
