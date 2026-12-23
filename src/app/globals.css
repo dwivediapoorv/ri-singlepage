@@ -22,3 +22,9 @@ body {
   background: var(--color-ink);
   color: var(--color-paper);
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
