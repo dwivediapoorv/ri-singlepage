@@ -207,20 +207,17 @@ export default function ShopifyLanding() {
         </div>
         </div>
 
-        <section className="bg-brand-stone py-24 lg:py-32">
+        <section className="bg-brand-stone py-20 lg:py-24">
           <div className="mx-auto max-w-6xl px-6">
             <h2 className={h2}>Our Shopify Development Services</h2>
-            <ul className="mt-12 border-b border-brand-ink/20">
+            <ul className="mt-10 grid gap-x-16 border-b border-brand-ink/20 md:grid-cols-2">
               {services.map((o) => (
-                <li
-                  key={o.title}
-                  className="grid gap-3 border-t border-brand-ink/20 py-8 md:grid-cols-[1fr_1.1fr] md:gap-12"
-                >
-                  <h3 className="flex items-center gap-4 text-xl font-semibold sm:text-[26px] sm:leading-tight">
-                    <span aria-hidden="true" className="size-4 shrink-0 rounded-full bg-brand-coral" />
+                <li key={o.title} className="border-t border-brand-ink/20 py-6">
+                  <h3 className="flex items-center gap-3 text-lg font-semibold sm:text-[22px] sm:leading-tight">
+                    <span aria-hidden="true" className="size-3 shrink-0 rounded-full bg-brand-coral" />
                     {o.title}
                   </h3>
-                  <p className="text-[17px] sm:text-lg text-brand-muted">{o.text}</p>
+                  <p className="mt-2 text-base text-brand-muted sm:text-[17px]">{o.text}</p>
                 </li>
               ))}
             </ul>
