@@ -340,23 +340,24 @@ export default function ShopifyLanding() {
           </div>
         </section>
 
-        <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
+        <section className="how-expand flex min-h-svh flex-col justify-center bg-brand-ink py-10 text-brand-paper">
+          <div className="mx-auto w-full max-w-6xl px-6">
           <h2 className={`${h2} md:mx-auto md:text-center`}>How It Works</h2>
-          <ol className="relative mt-12 md:mt-16">
+          <ol className="relative mt-10">
             {steps.map((s, i) => {
               const left = i % 2 === 0;
               const last = i === steps.length - 1;
               return (
                 <li
                   key={s.title}
-                  className={`relative pl-20 md:w-1/2 ${last ? "" : "pb-8 md:pb-10"} ${
+                  className={`relative pl-20 md:w-1/2 ${last ? "" : "pb-6"} ${
                     left ? "md:mr-auto md:pl-0 md:pr-16" : "md:ml-auto md:pl-16"
                   }`}
                 >
                   {!last && (
                     <span
                       aria-hidden="true"
-                      className={`absolute left-[27px] top-[28px] h-full w-0.5 bg-brand-ink/25 ${
+                      className={`absolute left-[27px] top-[28px] h-full w-0.5 bg-brand-paper/25 ${
                         left ? "md:left-auto md:right-0 md:translate-x-1/2" : "md:left-0 md:-translate-x-1/2"
                       }`}
                     />
@@ -371,11 +372,11 @@ export default function ShopifyLanding() {
                   </span>
                   <span
                     aria-hidden="true"
-                    className={`absolute top-[27px] hidden h-0.5 w-9 bg-brand-ink/25 md:block ${
+                    className={`absolute top-[27px] hidden h-0.5 w-9 bg-brand-paper/25 md:block ${
                       left ? "right-[28px]" : "left-[28px]"
                     }`}
                   />
-                  <div className="rounded-[28px] bg-brand-stone p-6 sm:p-8">
+                  <div className="rounded-[28px] bg-brand-stone p-5 text-brand-ink sm:p-6">
                     <h3 className="text-xl font-semibold sm:text-[26px] sm:leading-tight">{s.title}</h3>
                     <p className="mt-2 text-[17px] text-brand-muted sm:text-lg">{s.text}</p>
                   </div>
@@ -383,6 +384,7 @@ export default function ShopifyLanding() {
               );
             })}
           </ol>
+          </div>
         </section>
 
         <section className="mx-auto max-w-3xl px-6 pb-24 lg:pb-32">
