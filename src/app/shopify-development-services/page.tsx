@@ -158,7 +158,8 @@ export default function ShopifyLanding() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
       <main>
-        <section className="mx-auto grid min-h-svh max-w-6xl content-center items-center gap-12 px-6 py-12 lg:grid-cols-[1.25fr_1fr] lg:gap-x-12 lg:gap-y-10">
+        <div className="flex min-h-svh flex-col">
+        <section className="mx-auto grid w-full flex-1 max-w-6xl content-center items-center gap-12 px-6 py-12 lg:grid-cols-[1.25fr_1fr] lg:gap-x-12 lg:gap-y-10">
           <div>
             <p className="text-base font-semibold uppercase tracking-wide text-brand-muted">
               Shopify development company
@@ -203,6 +204,7 @@ export default function ShopifyLanding() {
               rare Input is a Shopify Partner. You get a free quote before you commit.
             </p>
           </div>
+        </div>
         </div>
 
         <section className="bg-brand-stone py-24 lg:py-32">
