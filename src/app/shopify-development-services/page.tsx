@@ -340,30 +340,30 @@ export default function ShopifyLanding() {
           </div>
         </section>
 
-        <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
+        <section className="mx-auto max-w-6xl px-6 py-16 lg:py-20">
           <h2 className={`${h2} md:mx-auto md:text-center`}>How It Works</h2>
-          <ol className="relative mt-12 md:mt-16">
+          <ol className="relative mt-10 md:mt-12">
             {steps.map((s, i) => {
               const left = i % 2 === 0;
               const last = i === steps.length - 1;
               return (
                 <li
                   key={s.title}
-                  className={`relative pl-20 md:w-1/2 ${last ? "" : "pb-8 md:pb-10"} ${
-                    left ? "md:mr-auto md:pl-0 md:pr-16" : "md:ml-auto md:pl-16"
+                  className={`relative pl-16 md:w-1/2 ${last ? "" : "pb-5 md:pb-6"} ${
+                    left ? "md:mr-auto md:pl-0 md:pr-12" : "md:ml-auto md:pl-12"
                   }`}
                 >
                   {!last && (
                     <span
                       aria-hidden="true"
-                      className={`absolute left-[27px] top-[28px] h-full w-0.5 bg-brand-ink/25 ${
+                      className={`absolute left-[23px] top-[24px] h-full w-0.5 bg-brand-ink/25 ${
                         left ? "md:left-auto md:right-0 md:translate-x-1/2" : "md:left-0 md:-translate-x-1/2"
                       }`}
                     />
                   )}
                   <span
                     aria-hidden="true"
-                    className={`grow-on-scroll absolute top-0 z-10 flex size-14 items-center justify-center rounded-full bg-brand-coral text-2xl font-bold left-0 ${
+                    className={`grow-on-scroll absolute top-0 z-10 flex size-12 items-center justify-center rounded-full bg-brand-coral text-xl font-bold left-0 ${
                       left ? "md:left-auto md:right-0 md:translate-x-1/2" : "md:-translate-x-1/2"
                     }`}
                   >
@@ -371,13 +371,13 @@ export default function ShopifyLanding() {
                   </span>
                   <span
                     aria-hidden="true"
-                    className={`absolute top-[27px] hidden h-0.5 w-9 bg-brand-ink/25 md:block ${
-                      left ? "right-[28px]" : "left-[28px]"
+                    className={`absolute top-[23px] hidden h-0.5 w-6 bg-brand-ink/25 md:block ${
+                      left ? "right-[24px]" : "left-[24px]"
                     }`}
                   />
-                  <div className="rounded-[28px] bg-brand-stone p-6 sm:p-8">
-                    <h3 className="text-xl font-semibold sm:text-[26px] sm:leading-tight">{s.title}</h3>
-                    <p className="mt-2 text-[17px] text-brand-muted sm:text-lg">{s.text}</p>
+                  <div className="rounded-3xl bg-brand-stone p-5 sm:p-6">
+                    <h3 className="text-lg font-semibold sm:text-[22px] sm:leading-tight">{s.title}</h3>
+                    <p className="mt-1.5 text-base text-brand-muted sm:text-[17px]">{s.text}</p>
                   </div>
                 </li>
               );
