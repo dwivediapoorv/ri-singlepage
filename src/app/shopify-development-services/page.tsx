@@ -385,9 +385,9 @@ export default function ShopifyLanding() {
           </ol>
         </section>
 
-        <section className="mx-auto max-w-3xl px-6 pb-24 lg:pb-32">
-          <h2 className={h2}>Shopify Development FAQs</h2>
-          <div className="mt-12 divide-y divide-brand-ink/20 border-y border-brand-ink/20">
+        <section className="mx-auto grid max-w-6xl gap-10 px-6 pb-24 lg:grid-cols-[1fr_2fr] lg:gap-20 lg:pb-32">
+          <h2 className={`${h2} lg:sticky lg:top-12 lg:self-start`}>Got Any Questions?</h2>
+          <div className="divide-y divide-brand-ink/20 border-y border-brand-ink/20">
             {faqs.map((f) => (
               <details key={f.q} name="faq" className="group py-6">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-xl font-semibold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-ink [&::-webkit-details-marker]:hidden">
