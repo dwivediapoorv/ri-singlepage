@@ -207,8 +207,8 @@ export default function ShopifyLanding() {
         </div>
         </div>
 
-        <section className="bg-brand-stone py-20 lg:py-24">
-          <div className="mx-auto max-w-6xl px-6">
+        <section className="bg-brand-stone">
+          <div className="mx-auto flex min-h-svh max-w-6xl flex-col justify-center px-6 py-16">
             <h2 className={h2}>Our Shopify Development Services</h2>
             <ul className="mt-10 grid gap-x-16 border-b border-brand-ink/20 md:grid-cols-2">
               {services.map((o) => (
