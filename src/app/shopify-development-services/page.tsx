@@ -363,7 +363,7 @@ export default function ShopifyLanding() {
                   )}
                   <span
                     aria-hidden="true"
-                    className={`absolute top-0 z-10 flex size-14 items-center justify-center rounded-full bg-brand-coral text-2xl font-bold left-0 ${
+                    className={`grow-on-scroll absolute top-0 z-10 flex size-14 items-center justify-center rounded-full bg-brand-coral text-2xl font-bold left-0 ${
                       left ? "md:left-auto md:right-0 md:translate-x-1/2" : "md:-translate-x-1/2"
                     }`}
                   >
