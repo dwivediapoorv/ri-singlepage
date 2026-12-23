@@ -1,6 +1,7 @@
 import Image from "next/image";
 import ShopifyForm from "./shopify-form";
 import WorkCarousel from "./work-carousel";
+import MigrationTimeline from "./migration-timeline";
 
 const cta =
   "inline-block rounded-full bg-brand-coral px-8 py-4 text-base font-semibold text-brand-ink transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-ink";
@@ -412,15 +413,7 @@ export default function ShopifyLanding() {
             <p className="mt-6 max-w-2xl text-[17px] sm:text-lg text-brand-soft">
               Moving from WordPress, WooCommerce or Magento is more than copying products. We plan it first, so launch day is calm.
             </p>
-            <ol className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
-              {migrationSteps.map((x, n) => (
-                <li key={x.title} className="border-t border-brand-paper/30 pt-6">
-                  <span className="text-5xl font-bold text-brand-coral">{n + 1}</span>
-                  <h3 className="mt-4 text-xl font-semibold">{x.title}</h3>
-                  <p className="mt-3 text-[17px] text-brand-soft">{x.text}</p>
-                </li>
-              ))}
-            </ol>
+            <MigrationTimeline steps={migrationSteps} />
           </div>
         </section>
 
