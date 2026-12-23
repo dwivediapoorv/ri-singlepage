@@ -80,6 +80,26 @@ const next = [
   "You decide, with no pressure",
 ];
 
+const integrations = [
+  { title: "ERP, CRM and accounting", text: "Orders, customers and products flow between Shopify and the systems your team already runs the business on." },
+  { title: "Inventory, shipping and fulfilment", text: "Stock levels stay right across channels, and shipping and delivery updates reach your customers without manual work." },
+  { title: "Analytics and marketing tools", text: "We set up tracking and connect your marketing platforms, then check the numbers match before launch." },
+];
+
+const speedSeo = [
+  { title: "Store speed", text: "We review images, theme code and the scripts your apps add, then remove what slows the store down." },
+  { title: "Technical SEO", text: "Clean page structure, structured data and indexing set up properly, so search engines can read your store." },
+  { title: "Mobile experience", text: "We test product pages, cart and checkout on real phone sizes, because most of your shoppers use one." },
+  { title: "Testing before launch", text: "Product options, cart, checkout and every connected tool are tested before your store goes live." },
+];
+
+const migrationSteps = [
+  { title: "Audit", text: "We review your current store: products, pages, URLs, apps and anything custom." },
+  { title: "Plan the data and URLs", text: "We map products, customers and orders, and plan redirects for the pages that matter." },
+  { title: "Build and test", text: "We build the Shopify store, connect the tools you need and test the full buying journey." },
+  { title: "Launch and monitor", text: "We launch together, check redirects and tracking, and fix any issue that appears after." },
+];
+
 const faqs = [
   {
     q: "How much does a Shopify store cost?",
@@ -108,6 +128,22 @@ const faqs = [
   {
     q: "What happens after launch?",
     a: "We stay close. You can ask us for fixes, updates and new features whenever you need them.",
+  },
+  {
+    q: "Will my search rankings stay the same after I move to Shopify?",
+    a: "No agency can promise that, and we will not. What we do is lower the risk: we list your important pages, redirect each one to its new address, carry over page titles and descriptions, and check search and analytics after launch.",
+  },
+  {
+    q: "Can you connect Shopify to our ERP, CRM or inventory system?",
+    a: "Usually yes, if the system has an API we can use. We look at what it supports first, then tell you what can be connected, such as products, stock, customers and orders, before you commit.",
+  },
+  {
+    q: "Do you offer ongoing Shopify support after launch?",
+    a: "Yes. We can fix bugs, update your theme, add features and review speed on a monthly plan or as one-off jobs. We agree how support works before the project starts.",
+  },
+  {
+    q: "Can you build a custom Shopify app?",
+    a: "Yes, when an app from the Shopify App Store does not do what you need. We start by checking that a ready-made app really cannot do it, so you only pay for custom work when it is worth it.",
   },
 ];
 
@@ -330,6 +366,61 @@ export default function ShopifyLanding() {
               </li>
             ))}
           </ul>
+          </div>
+        </section>
+
+        <section className="bg-brand-paper">
+          <div className="mx-auto flex min-h-svh max-w-6xl flex-col justify-center px-6 py-16">
+            <h2 className={h2}>Shopify Integrations With the Tools You Already Use</h2>
+            <p className="mt-6 max-w-2xl text-[17px] sm:text-lg text-brand-muted">
+              Your store should not work alone. We connect Shopify to the systems behind your business, so your team stops copying data by hand.
+            </p>
+            <ul className="mt-12 grid gap-10 md:grid-cols-3 md:gap-12">
+              {integrations.map((x) => (
+                <li key={x.title} className="border-t-2 border-brand-ink pt-6">
+                  <h3 className="text-xl font-semibold sm:text-[26px] sm:leading-tight">{x.title}</h3>
+                  <p className="mt-3 text-[17px] sm:text-lg text-brand-muted">{x.text}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section className="bg-brand-stone">
+          <div className="mx-auto flex min-h-svh max-w-6xl flex-col justify-center px-6 py-16">
+            <h2 className={h2}>Shopify Speed and Technical SEO</h2>
+            <p className="mt-6 max-w-2xl text-[17px] sm:text-lg text-brand-muted">
+              A store can look great and still be slow or hard for search engines to read. We fix what sits under the design.
+            </p>
+            <ul className="mt-12 grid gap-x-12 gap-y-10 sm:grid-cols-2">
+              {speedSeo.map((x) => (
+                <li key={x.title} className="border-t-2 border-brand-ink pt-6">
+                  <h3 className="flex items-center gap-4 text-xl font-semibold">
+                    <span aria-hidden="true" className="size-4 shrink-0 rounded-full bg-brand-coral" />
+                    {x.title}
+                  </h3>
+                  <p className="mt-3 text-[17px] sm:text-lg text-brand-muted">{x.text}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section className="bg-brand-ink text-brand-paper">
+          <div className="mx-auto flex min-h-svh max-w-6xl flex-col justify-center px-6 py-16">
+            <h2 className={h2}>Shopify Migration, Step by Step</h2>
+            <p className="mt-6 max-w-2xl text-[17px] sm:text-lg text-brand-soft">
+              Moving from WordPress, WooCommerce or Magento is more than copying products. We plan it first, so launch day is calm.
+            </p>
+            <ol className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+              {migrationSteps.map((x, n) => (
+                <li key={x.title} className="border-t border-brand-paper/30 pt-6">
+                  <span className="text-5xl font-bold text-brand-coral">{n + 1}</span>
+                  <h3 className="mt-4 text-xl font-semibold">{x.title}</h3>
+                  <p className="mt-3 text-[17px] text-brand-soft">{x.text}</p>
+                </li>
+              ))}
+            </ol>
           </div>
         </section>
 
