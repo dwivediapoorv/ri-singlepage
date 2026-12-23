@@ -389,7 +389,7 @@ export default function ShopifyLanding() {
           </div>
         </section>
 
-        <section className="mx-auto grid max-w-6xl gap-10 px-6 pb-24 lg:grid-cols-[1fr_2fr] lg:gap-20 lg:pb-32">
+        <section className="mx-auto grid max-w-6xl gap-10 px-6 py-24 lg:grid-cols-[1fr_2fr] lg:gap-20 lg:py-32">
           <div className="lg:sticky lg:top-12 lg:self-start">
             <h2 className={h2}>Got Any Questions?</h2>
             <p className="mt-6 max-w-sm text-[17px] text-brand-muted sm:text-lg">
