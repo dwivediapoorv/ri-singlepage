@@ -1,9 +1,12 @@
 "use client";
 
-import { Children, useRef, useState, type ReactNode } from "react";
+import { Children, useEffect, useRef, useState, type ReactNode } from "react";
 
-// One project at a time on every screen size. Swipe on a phone, or use the
-// arrows and dots underneath.
+const INTERVAL_MS = 3000;
+
+// One project at a time on every screen size. It moves on by itself every
+// 3 seconds, and holds still while someone hovers or touches it. Visitors who
+// ask for reduced motion only get the dots.
 export default function WorkCarousel({
   children,
   labels,
@@ -12,9 +15,10 @@ export default function WorkCarousel({
   labels: string[];
 }) {
   const track = useRef<HTMLDivElement>(null);
+  const paused = useRef(false);
   const [active, setActive] = useState(0);
   const slides = Children.toArray(children);
-  const last = slides.length - 1;
+  const count = slides.length;
 
   function onScroll() {
     const el = track.current;
@@ -25,15 +29,31 @@ export default function WorkCarousel({
   function go(i: number) {
     const el = track.current;
     if (!el) return;
-    const next = Math.min(Math.max(i, 0), last);
-    el.scrollTo({ left: next * el.clientWidth, behavior: "smooth" });
+    el.scrollTo({ left: i * el.clientWidth, behavior: "smooth" });
   }
 
-  const arrow =
-    "grid size-12 place-items-center rounded-full bg-brand-coral text-brand-ink transition-opacity disabled:opacity-30";
+  useEffect(() => {
+    if (count < 2) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const id = window.setInterval(() => {
+      const el = track.current;
+      if (!el || paused.current || document.hidden) return;
+      const now = Math.round(el.scrollLeft / el.clientWidth);
+      el.scrollTo({ left: ((now + 1) % count) * el.clientWidth, behavior: "smooth" });
+    }, INTERVAL_MS);
+    return () => window.clearInterval(id);
+  }, [count]);
 
   return (
-    <div aria-roledescription="carousel" aria-label="Our work">
+    <div
+      aria-roledescription="carousel"
+      aria-label="Our work"
+      onMouseEnter={() => (paused.current = true)}
+      onMouseLeave={() => (paused.current = false)}
+      onTouchStart={() => (paused.current = true)}
+      onTouchEnd={() => (paused.current = false)}
+      onTouchCancel={() => (paused.current = false)}
+    >
       <div
         ref={track}
         onScroll={onScroll}
@@ -43,50 +63,26 @@ export default function WorkCarousel({
           <div
             key={i}
             aria-roledescription="slide"
-            aria-label={`${i + 1} of ${slides.length}: ${labels[i] ?? ""}`}
+            aria-label={`${i + 1} of ${count}: ${labels[i] ?? ""}`}
             className="flex w-full shrink-0 snap-center items-center"
           >
             <div className="w-full">{slide}</div>
           </div>
         ))}
       </div>
-      <div className="mt-8 flex items-center justify-center gap-5">
-        <button
-          type="button"
-          onClick={() => go(active - 1)}
-          disabled={active === 0}
-          aria-label="Previous project"
-          className={arrow}
-        >
-          <svg aria-hidden="true" viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M15 5l-7 7 7 7" />
-          </svg>
-        </button>
-        <div className="flex gap-3">
-          {slides.map((_, i) => (
-            <button
-              key={i}
-              type="button"
-              onClick={() => go(i)}
-              aria-label={`Show ${labels[i] ?? `project ${i + 1}`}`}
-              aria-current={active === i}
-              className={`size-3 rounded-full transition-colors ${
-                active === i ? "bg-brand-coral" : "bg-brand-paper/30"
-              }`}
-            />
-          ))}
-        </div>
-        <button
-          type="button"
-          onClick={() => go(active + 1)}
-          disabled={active === last}
-          aria-label="Next project"
-          className={arrow}
-        >
-          <svg aria-hidden="true" viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M9 5l7 7-7 7" />
-          </svg>
-        </button>
+      <div className="mt-8 flex justify-center gap-3">
+        {slides.map((_, i) => (
+          <button
+            key={i}
+            type="button"
+            onClick={() => go(i)}
+            aria-label={`Show ${labels[i] ?? `project ${i + 1}`}`}
+            aria-current={active === i}
+            className={`size-3 rounded-full transition-colors ${
+              active === i ? "bg-brand-coral" : "bg-brand-paper/30"
+            }`}
+          />
+        ))}
       </div>
     </div>
   );

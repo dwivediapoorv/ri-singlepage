@@ -213,8 +213,8 @@ export default function ShopifyLanding() {
           </div>
         </section>
 
-        <section className="bg-brand-ink py-24 text-brand-paper lg:py-32">
-          <div className="mx-auto mb-6 max-w-6xl px-6">
+        <section className="bg-brand-ink py-24 text-brand-paper lg:flex lg:min-h-svh lg:flex-col lg:justify-center lg:py-16">
+          <div className="mx-auto mb-6 w-full max-w-6xl px-6">
             <h2 className="text-base font-semibold uppercase tracking-wide text-brand-soft">Our work</h2>
           </div>
           <WorkCarousel labels={["Clean & Conscious Care", "Inavshi"]}>
