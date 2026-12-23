@@ -50,24 +50,3 @@ body {
     }
   }
 }
-
-/* A full-screen section that opens up from a thin line in the middle to the
-   whole screen as it scrolls into view. */
-@keyframes expand-section {
-  from {
-    clip-path: inset(50% 0 50% 0);
-  }
-  to {
-    clip-path: inset(0 0 0 0);
-  }
-}
-
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .how-expand {
-      animation: expand-section linear both;
-      animation-timeline: view();
-      animation-range: cover 0% cover 42%;
-    }
-  }
-}
