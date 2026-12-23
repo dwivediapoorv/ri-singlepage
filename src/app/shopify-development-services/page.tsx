@@ -386,7 +386,12 @@ export default function ShopifyLanding() {
         </section>
 
         <section className="mx-auto grid max-w-6xl gap-10 px-6 pb-24 lg:grid-cols-[1fr_2fr] lg:gap-20 lg:pb-32">
-          <h2 className={`${h2} lg:sticky lg:top-12 lg:self-start`}>Got Any Questions?</h2>
+          <div className="lg:sticky lg:top-12 lg:self-start">
+            <h2 className={h2}>Got Any Questions?</h2>
+            <p className="mt-6 max-w-sm text-[17px] text-brand-muted sm:text-lg">
+              Here are straight answers about Shopify development: what it costs, how long it takes and how we work. If yours is not here, send us your question and we will reply with a free quote.
+            </p>
+          </div>
           <div className="divide-y divide-brand-ink/20 border-y border-brand-ink/20">
             {faqs.map((f) => (
               <details key={f.q} name="faq" className="group py-6">
