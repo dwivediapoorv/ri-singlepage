@@ -251,8 +251,8 @@ export default function ShopifyLanding() {
               />
             </div>
           </div>
-          <div className="mx-auto max-w-6xl px-6 lg:mt-24">
-            <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-24 lg:border-t lg:border-brand-paper/15 lg:pt-16">
+          <div className="mx-auto max-w-6xl px-6">
+            <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-24">
               <div>
                 <h3 className={h2}>
                   A Custom Website for a Print‑on‑Demand Brand
