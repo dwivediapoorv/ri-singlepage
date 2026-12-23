@@ -193,6 +193,18 @@ export default function ShopifyLanding() {
           </ul>
         </section>
 
+        <div className="bg-brand-ink text-brand-paper">
+          <div className="mx-auto flex max-w-6xl flex-col items-center justify-center gap-3 px-6 py-6 text-center sm:flex-row sm:gap-5">
+            <span className="inline-flex items-center gap-3 rounded-full border border-brand-paper/30 px-5 py-2 text-base font-semibold sm:text-lg">
+              <span aria-hidden="true" className="size-3 rounded-full bg-brand-coral" />
+              Shopify Partner
+            </span>
+            <p className="text-[17px] text-brand-soft sm:text-lg">
+              rare Input is a Shopify Partner. You get a free quote before you commit.
+            </p>
+          </div>
+        </div>
+
         <section className="bg-brand-stone py-24 lg:py-32">
           <div className="mx-auto max-w-6xl px-6">
             <h2 className={h2}>Our Shopify Development Services</h2>
