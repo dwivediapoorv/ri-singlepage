@@ -193,7 +193,7 @@ export default function ShopifyLanding() {
           </ul>
         </section>
 
-        <section className="pb-24 lg:pb-32">
+        <section className="bg-brand-stone py-24 lg:py-32">
           <div className="mx-auto max-w-6xl px-6">
             <h2 className={h2}>Our Shopify Development Services</h2>
             <ul className="mt-12 border-b border-brand-ink/20">
@@ -291,7 +291,7 @@ export default function ShopifyLanding() {
           </WorkCarousel>
         </section>
 
-        <section className="mx-auto max-w-6xl px-6 pt-24 lg:pt-32">
+        <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
           <h2 className={h2}>Shopify Development for Your Industry</h2>
           <p className="mt-6 max-w-xl text-[17px] sm:text-lg text-brand-muted">
             We have worked with brands in these industries.
@@ -305,7 +305,8 @@ export default function ShopifyLanding() {
           </ul>
         </section>
 
-        <section className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
+        <section className="bg-brand-stone">
+          <div className="mx-auto max-w-6xl px-6 py-24 lg:py-32">
           <h2 className={h2}>Why Choose Our Shopify Development Agency</h2>
           <ul className="mt-12 grid gap-x-12 gap-y-10 sm:grid-cols-2">
             {reasons.map((r) => (
@@ -318,9 +319,10 @@ export default function ShopifyLanding() {
               </li>
             ))}
           </ul>
+          </div>
         </section>
 
-        <section className="bg-brand-stone py-24 lg:py-32">
+        <section className="py-24 lg:py-32">
           <div className="mx-auto max-w-6xl px-6">
             <h2 className={h2}>Hire Shopify Developers</h2>
             <p className="mt-6 max-w-2xl text-[17px] sm:text-lg text-brand-muted">
@@ -340,7 +342,8 @@ export default function ShopifyLanding() {
           </div>
         </section>
 
-        <section className="mx-auto flex min-h-svh max-w-6xl flex-col justify-center px-6 py-12">
+        <section className="bg-brand-stone">
+          <div className="mx-auto flex min-h-svh max-w-6xl flex-col justify-center px-6 py-12">
           <h2 className={`${h2} md:mx-auto md:text-center`}>How It Works</h2>
           <ol className="relative mt-10 md:mt-12">
             {steps.map((s, i) => {
@@ -375,7 +378,7 @@ export default function ShopifyLanding() {
                       left ? "right-[24px]" : "left-[24px]"
                     }`}
                   />
-                  <div className="rounded-3xl bg-brand-stone p-5 sm:p-6">
+                  <div className="rounded-3xl bg-brand-paper p-5 sm:p-6">
                     <h3 className="text-lg font-semibold sm:text-[22px] sm:leading-tight">{s.title}</h3>
                     <p className="mt-1.5 text-base text-brand-muted sm:text-[17px]">{s.text}</p>
                   </div>
@@ -383,6 +386,7 @@ export default function ShopifyLanding() {
               );
             })}
           </ol>
+          </div>
         </section>
 
         <section className="mx-auto grid max-w-6xl gap-10 px-6 pb-24 lg:grid-cols-[1fr_2fr] lg:gap-20 lg:pb-32">
