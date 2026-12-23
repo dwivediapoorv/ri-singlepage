@@ -340,7 +340,7 @@ export default function ShopifyLanding() {
           </div>
         </section>
 
-        <section className="mx-auto max-w-6xl px-6 py-16 lg:py-20">
+        <section className="mx-auto flex min-h-svh max-w-6xl flex-col justify-center px-6 py-12">
           <h2 className={`${h2} md:mx-auto md:text-center`}>How It Works</h2>
           <ol className="relative mt-10 md:mt-12">
             {steps.map((s, i) => {
