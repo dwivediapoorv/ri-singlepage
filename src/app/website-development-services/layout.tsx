@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/figtree";
 
-const title = "Website Development Services & Company | rare Input";
+const title = "Custom Website Development Services & Company | rare Input";
 const description =
-  "Website development services from rare Input: business websites, custom websites, web apps and portals, and redesigns. Get a free quote.";
+  "Custom website development services from rare Input: small business websites, custom web development, web apps, portals and redesign. Get a free quote.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),
