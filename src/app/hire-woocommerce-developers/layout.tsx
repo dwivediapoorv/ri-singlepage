@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/figtree";
 
-const title = "Hire WooCommerce Developers (Full-Time, Part-Time or On-Demand) | rare Input";
+const title = "Hire WooCommerce Developers & Experts | rare Input";
 const description =
-  "Hire WooCommerce developers and experts from rare Input. Full-time, part-time or on-demand, for store builds, plugins, themes and support. Start within a week.";
+  "Hire WooCommerce developers full-time, part-time or on demand for store builds, plugins, themes and support. Start within a week.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),

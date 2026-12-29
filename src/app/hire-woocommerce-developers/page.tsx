@@ -40,8 +40,8 @@ const skills = [
     text: "Plugins that add the features your store needs, and links to the third-party tools you use.",
   },
   {
-    title: "Theme Customisation and Design",
-    text: "WooCommerce themes built or customised to your design.",
+    title: "Theme Customization and Design",
+    text: "WooCommerce themes built or customized to your design.",
   },
   {
     title: "Speed, Fixes and Support",

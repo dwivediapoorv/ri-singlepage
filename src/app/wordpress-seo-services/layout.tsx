@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/figtree";
 
-const title = "WordPress SEO Services | rare Input";
+const title = "WordPress SEO Services & Company | rare Input";
 const description =
-  "WordPress SEO services from rare Input: technical fixes, page improvements and content for WordPress websites. Get a free quote.";
+  "WordPress SEO services: technical fixes, page improvements and content for WordPress websites. Clear plan and a free quote first.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),

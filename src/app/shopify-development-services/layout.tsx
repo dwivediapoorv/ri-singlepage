@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),
   title: { absolute: "Shopify Development Services & Company | rare Input" },
   description:
-    "Custom Shopify development services: store design, theme and app development, Shopify Plus and migration. Hire Shopify developers. Get a free quote.",
+    "Custom Shopify development services from a Shopify Partner: store design, themes, apps, Plus and migration. See our work and get a free quote.",
   alternates: { canonical: "/shopify-development-services" },
   openGraph: {
     title: "Shopify Development Services & Company | rare Input",

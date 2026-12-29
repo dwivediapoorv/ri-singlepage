@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/figtree";
 
-const title = "Local SEO Services | rare Input";
+const title = "Local SEO Services for Small Business | rare Input";
 const description =
-  "Local SEO services from rare Input: help local customers find your business in search and on maps. Get a free quote.";
+  "Local SEO services for small business: Google Business Profile, local listings and landing pages that help nearby customers find you.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),

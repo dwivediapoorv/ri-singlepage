@@ -10,12 +10,12 @@ export default function StepTimeline({
   id = "step",
 }: {
   steps: Step[];
-  tone?: "dark" | "light";
+  tone?: "dark" | "light" | "paper";
   id?: string;
 }) {
   const [active, setActive] = useState(0);
-  const light = tone === "light";
-  const bg = light ? "bg-brand-stone" : "bg-brand-ink";
+  const light = tone !== "dark";
+  const bg = tone === "light" ? "bg-brand-stone" : tone === "paper" ? "bg-brand-paper" : "bg-brand-ink";
   const line = light ? "bg-brand-ink/25" : "bg-brand-paper/25";
   const ring = light ? "border-brand-ink/30" : "border-brand-paper/30";
   const tick = light ? "text-brand-ink" : "text-brand-ink";

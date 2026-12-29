@@ -3,7 +3,7 @@ import "@fontsource-variable/figtree";
 
 const title = "Website Speed Optimization Services | rare Input";
 const description =
-  "Website speed optimization services from rare Input: speed audits and fixes for Shopify, WordPress and WooCommerce sites. Get a free quote.";
+  "Website speed optimization services: audits and fixes for Shopify, WordPress and WooCommerce sites. Get a free quote.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),

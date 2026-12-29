@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/figtree";
 
-const title = "Ecommerce SEO Services | rare Input";
+const title = "Ecommerce SEO Services & Agency | rare Input";
 const description =
-  "Ecommerce SEO services from rare Input: product pages, category pages, site structure and technical fixes for online stores. Get a free quote.";
+  "Ecommerce SEO services for product pages, categories, site structure and technical fixes on Shopify, WooCommerce and more. Get a free quote.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),

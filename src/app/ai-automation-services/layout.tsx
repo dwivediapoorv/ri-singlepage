@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/figtree";
 
-const title = "AI Automation Services & AI Agents | rare Input";
+const title = "AI Automation Services & Agency | rare Input";
 const description =
-  "AI automation services from rare Input: workflow automation, AI agents and chatbots for your business. Get a free quote.";
+  "AI automation services: workflow automation, AI agents and chatbots built around how your business works. Get a free quote.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),

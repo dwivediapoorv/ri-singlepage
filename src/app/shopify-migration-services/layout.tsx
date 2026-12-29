@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/figtree";
 
-const title = "Shopify Migration Services (WooCommerce, Magento & Custom) | rare Input";
+const title = "Shopify Migration Services & Agency | rare Input";
 const description =
-  "Shopify migration services from rare Input: move your store from WooCommerce, Magento or a custom-built site to Shopify. Get a free quote.";
+  "Shopify migration services for WooCommerce, WordPress, Magento and custom stores. We plan products, URLs and redirects first. Get a free quote.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),

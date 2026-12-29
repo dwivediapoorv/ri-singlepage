@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/figtree";
 
-const title = "Google Ads and Shopping Ads Services | rare Input";
+const title = "Google Ads Management Services & Agency | rare Input";
 const description =
-  "Google Ads and Shopping ads services from rare Input: set up and manage your campaigns. Get a free quote.";
+  "Google Ads management services for Search and Shopping campaigns. We set up, manage and improve your account. Get a free quote.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),

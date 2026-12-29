@@ -29,7 +29,7 @@ const services = [
     text: "Shopify theme development from scratch. A custom theme made for your brand, with sections you can edit yourself in the theme editor.",
   },
   {
-    title: "Shopify Custom App Development",
+    title: "Shopify App Development Services",
     text: "Shopify custom app development for the things off-the-shelf apps don't do. We build apps and integrations that fit how your business works.",
   },
   {
@@ -53,7 +53,7 @@ const industries = [
   "Beauty and Personal Care",
   "Fashion and Apparel",
   "Print on Demand",
-  "Personalised Gifts",
+  "Personalized Gifts",
   "Health and Wellness",
 ];
 
@@ -83,7 +83,7 @@ const next = [
 
 const integrations = [
   { title: "ERP, CRM and accounting", text: "Orders, customers and products flow between Shopify and the systems your team already runs the business on." },
-  { title: "Inventory, shipping and fulfilment", text: "Stock levels stay right across channels, and shipping and delivery updates reach your customers without manual work." },
+  { title: "Inventory, shipping and fulfillment", text: "Stock levels stay right across channels, and shipping and delivery updates reach your customers without manual work." },
   { title: "Analytics and marketing tools", text: "We set up tracking and connect your marketing platforms, then check the numbers match before launch." },
 ];
 
@@ -145,6 +145,14 @@ const faqs = [
   {
     q: "Can you build a custom Shopify app?",
     a: "Yes, when an app from the Shopify App Store does not do what you need. We start by checking that a ready-made app really cannot do it, so you only pay for custom work when it is worth it.",
+  },
+  {
+    q: "Are you a Shopify development agency for US stores?",
+    a: "Yes. We work with stores in the US, and we are a Shopify Partner. Tell us about your store and we will reply with a free quote.",
+  },
+  {
+    q: "Do you offer Shopify store setup and maintenance?",
+    a: "Yes. We can set up a new store, redesign an existing one and keep it updated and fixed after launch. Tell us what you need and we will quote for it.",
   },
 ];
 
@@ -328,7 +336,7 @@ export default function ShopifyLanding() {
                 />
                 <Image
                   src="/inavshi-studio.jpg"
-                  alt="Inavshi's mug design tool on a phone, where customers type a name and pick colours"
+                  alt="Inavshi's mug design tool on a phone, where customers type a name and pick colors"
                   width={600}
                   height={900}
                   className="absolute bottom-[2%] right-[4%] w-[44%] rotate-[4deg] rounded-[28px] border-[6px] border-brand-ink"

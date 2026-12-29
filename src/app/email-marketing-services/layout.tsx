@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/figtree";
 
-const title = "Email Marketing Services | rare Input";
+const title = "Email Marketing Agency for Ecommerce | rare Input";
 const description =
-  "Email marketing services from rare Input: campaigns, welcome emails and abandoned-cart emails for your business. Get a free quote.";
+  "Email marketing agency for ecommerce: campaigns, welcome emails and abandoned-cart emails set up and managed. Get a free quote.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),

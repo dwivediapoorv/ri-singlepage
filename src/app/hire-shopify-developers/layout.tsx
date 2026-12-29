@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/figtree";
 
-const title = "Hire Shopify Developers (Full-Time, Part-Time or On-Demand) | rare Input";
+const title = "Hire Shopify Developers: Full-Time or Hourly | rare Input";
 const description =
-  "Hire Shopify developers and experts from rare Input, a Shopify agency. Full-time, part-time or on-demand, for themes, apps, Shopify Plus and support. Start within a week.";
+  "Hire Shopify developers from a Shopify Partner agency: full-time, part-time or by the hour. Start within a week. Get a free quote.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),

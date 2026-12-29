@@ -34,7 +34,7 @@ const services = [
   },
   {
     title: "Website Redesign Services",
-    text: "A new design and build for your current website, so it looks right on every screen, loads faster and turns more visitors into enquiries.",
+    text: "A new design and build for your current website, so it looks right on every screen, loads faster and turns more visitors into inquiries.",
   },
   {
     title: "Website Maintenance Services",
@@ -61,8 +61,8 @@ const tech = ["Next.js", "React", "Laravel", "PHP", "WordPress", "TypeScript", "
 
 const industries = [
   { title: "Healthcare", text: "Clear service pages, doctor profiles and easy ways to book or call." },
-  { title: "Education and training", text: "Course pages, enquiry forms and student portals." },
-  { title: "Professional services", text: "A trusted, professional website that brings in enquiries." },
+  { title: "Education and training", text: "Course pages, inquiry forms and student portals." },
+  { title: "Professional services", text: "A trusted, professional website that brings in inquiries." },
   { title: "Ecommerce and retail", text: "Fast product pages and a simple path to checkout." },
   { title: "Startups and software", text: "A launch website, a web app or a customer dashboard." },
   { title: "Local service businesses", text: "A website that shows up when people near you search." },
@@ -93,7 +93,7 @@ const reasons = [
 ];
 
 const foundations = [
-  { title: "Speed", text: "Light pages, optimised images and clean code, so your website loads quickly on phones and laptops." },
+  { title: "Speed", text: "Light pages, optimized images and clean code, so your website loads quickly on phones and laptops." },
   { title: "Mobile first", text: "We design and test every page on phone sizes first, because most of your visitors use one." },
   { title: "SEO basics", text: "Page titles, headings, structured data and a sitemap set up properly, so search engines can read your website." },
   { title: "Security and backups", text: "Secure forms, updated software and regular backups, so a problem never costs you your website." },

@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/figtree";
 
-const title = "Mobile App Development Services (Flutter) | rare Input";
+const title = "Custom Mobile App Development Services | rare Input";
 const description =
-  "Mobile app development services from rare Input: Flutter apps for iOS and Android, built from your idea and kept up to date. Get a free quote.";
+  "Custom mobile app development services: Flutter apps for iOS and Android, built from your idea and kept up to date. Get a free quote.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),

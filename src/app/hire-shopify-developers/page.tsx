@@ -78,7 +78,7 @@ const industries = [
   "Beauty and Personal Care",
   "Fashion and Apparel",
   "Print on Demand",
-  "Personalised Gifts",
+  "Personalized Gifts",
   "Health and Wellness",
 ];
 

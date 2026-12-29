@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/figtree";
 
-const title = "Conversion Rate Optimization (CRO) Services | rare Input";
+const title = "Conversion Rate Optimization Services (CRO) | rare Input";
 const description =
-  "Conversion rate optimization services from rare Input: improve your product pages, checkout and landing pages so more visitors buy. Get a free quote.";
+  "Conversion rate optimization services for product pages, checkout and landing pages. Clear plan, changes you can review, free quote.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rareinput.com"),
