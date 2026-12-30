@@ -11,6 +11,24 @@ export const content: Content = {
     "Businesses starting with paid ads",
     "Brands with ads that stopped working"
   ],
+  "about": {
+    "title": "What Is Meta Ads Management?",
+    "intro": "Meta ads management is the setup, running and improvement of your ads on Facebook and Instagram, which Meta runs. A Facebook ads agency plans the campaigns, makes the ads and adjusts them as results come in.",
+    "items": [
+      {
+        "title": "Reach the right people",
+        "text": "Show your business to people likely to be interested."
+      },
+      {
+        "title": "Bring back visitors",
+        "text": "Ads for people who visited but did not buy."
+      },
+      {
+        "title": "Clear reporting",
+        "text": "See what you spent and what it did."
+      }
+    ]
+  },
   "services": {
     "title": "Our Facebook and Meta Ads Services",
     "intro": "Meta runs Facebook and Instagram ads. Our service covers setting up, running and improving your campaigns.",

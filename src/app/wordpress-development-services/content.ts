@@ -11,6 +11,24 @@ export const content: Content = {
     "Sites that need ongoing care",
     "Sites stuck with a plugin they cannot change"
   ],
+  "about": {
+    "title": "What Is WordPress Development?",
+    "intro": "WordPress development is building and looking after websites on WordPress. It covers custom themes, plugins, speed, security and maintenance, so your site works the way your business does.",
+    "items": [
+      {
+        "title": "Built for you",
+        "text": "A theme and features made around your design."
+      },
+      {
+        "title": "Easy to update",
+        "text": "Your team can edit content without a developer."
+      },
+      {
+        "title": "Looked after",
+        "text": "Updates, security checks and fixes."
+      }
+    ]
+  },
   "services": {
     "title": "Our WordPress Development Services",
     "intro": "From a new site to a fix on an old one, our WordPress development service covers what a business site needs.",

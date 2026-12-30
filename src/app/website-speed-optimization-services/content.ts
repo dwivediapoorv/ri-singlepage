@@ -11,6 +11,24 @@ export const content: Content = {
     "Sites that fail speed tests",
     "Sites weighed down by apps and plugins"
   ],
+  "about": {
+    "title": "What Is Website Speed Optimization?",
+    "intro": "Website speed optimization is the work of making your pages load faster. It means finding what slows your site down, such as heavy images, extra apps or plugins and bulky code, and fixing it.",
+    "items": [
+      {
+        "title": "Fewer lost visitors",
+        "text": "People stay when pages load quickly."
+      },
+      {
+        "title": "Better experience on phones",
+        "text": "Lighter pages for slower connections."
+      },
+      {
+        "title": "A helping hand for SEO",
+        "text": "Speed is one of the things search engines look at."
+      }
+    ]
+  },
   "services": {
     "title": "Our Website Speed Optimization Services",
     "intro": "A fast site keeps visitors on the page. Our speed service finds what slows your pages down and fixes it.",

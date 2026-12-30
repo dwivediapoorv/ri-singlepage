@@ -11,6 +11,24 @@ export const content: Content = {
     "Business sites on WordPress",
     "Sites with plugin clutter"
   ],
+  "about": {
+    "title": "What Is WordPress SEO?",
+    "intro": "WordPress SEO is the work that helps your WordPress website show up in search results. It covers your pages and content, your theme and plugins, and the technical settings behind them.",
+    "items": [
+      {
+        "title": "Be found",
+        "text": "Show up when people search for what you offer."
+      },
+      {
+        "title": "Faster, cleaner site",
+        "text": "Fewer plugin problems and quicker pages."
+      },
+      {
+        "title": "Clear pages",
+        "text": "Titles and content that match what people search for."
+      }
+    ]
+  },
   "services": {
     "title": "Our WordPress SEO Services",
     "intro": "WordPress SEO is the work that helps your WordPress site show up when people search for what you offer. Our WordPress SEO service covers both the pages visitors read and the settings they never see.",

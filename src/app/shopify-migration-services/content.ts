@@ -11,6 +11,24 @@ export const content: Content = {
     "Sites built on WordPress",
     "Custom-built stores moving to Shopify"
   ],
+  "about": {
+    "title": "What Is a Shopify Migration?",
+    "intro": "A Shopify migration moves your store from another platform, such as WooCommerce, WordPress, Magento or a custom-built store, to Shopify. It covers your products, content and URLs, so you keep your catalog and your search traffic.",
+    "items": [
+      {
+        "title": "Your catalog moves with you",
+        "text": "Products, collections and content."
+      },
+      {
+        "title": "Search traffic protected",
+        "text": "Old URLs mapped to the new ones."
+      },
+      {
+        "title": "A store ready to sell",
+        "text": "Set up and tested before you switch."
+      }
+    ]
+  },
   "services": {
     "title": "Our Shopify Migration Services",
     "intro": "Moving your store is a big step. Our Shopify migration service plans it carefully, so you keep your products, customers and search traffic.",

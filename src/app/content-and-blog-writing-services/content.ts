@@ -11,6 +11,24 @@ export const content: Content = {
     "Sites that need clearer copy",
     "Brands that need a steady content plan"
   ],
+  "about": {
+    "title": "What Is SEO Content Writing?",
+    "intro": "SEO content writing is writing planned around what people search for. Blog posts, product descriptions and website copy answer real questions in a clear voice, so your pages can be found and help people decide.",
+    "items": [
+      {
+        "title": "Answers real questions",
+        "text": "Content built around what customers search for."
+      },
+      {
+        "title": "In your voice",
+        "text": "Writing that sounds like your business."
+      },
+      {
+        "title": "Built to be found",
+        "text": "Clear structure that search engines can follow."
+      }
+    ]
+  },
   "services": {
     "title": "Our Content and Blog Writing Services",
     "intro": "Good content answers real questions in a clear voice. Our content writing service covers the writing most businesses need.",

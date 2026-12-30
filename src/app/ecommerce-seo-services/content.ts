@@ -4,13 +4,31 @@ export const content: Content = {
   "slug": "ecommerce-seo-services",
   "eyebrow": "Ecommerce SEO company",
   "h1": "Ecommerce SEO Services for Online Stores.",
-  "intro": "rare Input is an ecommerce SEO agency. Our ecommerce SEO services cover product pages, category pages, site structure and technical fixes on Shopify, WooCommerce and other platforms. You get a free quote first.",
+  "intro": "If shoppers cannot find your product pages, you lose sales every day. rare Input is an ecommerce SEO agency. Our ecommerce SEO services cover product pages, category pages, site structure and technical fixes on Shopify, WooCommerce and other platforms. You get a free quote first.",
   "audiences": [
     "Online store owners",
     "Stores with many products",
     "Brands that depend on search traffic",
     "Stores that just relaunched"
   ],
+  "about": {
+    "title": "What Is Ecommerce SEO?",
+    "intro": "Ecommerce SEO is the process of improving your online store so it shows up in search results. It focuses on product pages, category pages, technical performance and content, so people who are ready to buy can find you.",
+    "items": [
+      {
+        "title": "Rank for buyer searches",
+        "text": "Show up when shoppers search for what you sell."
+      },
+      {
+        "title": "Steady organic traffic",
+        "text": "Visitors who do not cost you per click."
+      },
+      {
+        "title": "Lower cost per customer",
+        "text": "Search keeps working after the work is done."
+      }
+    ]
+  },
   "services": {
     "title": "Our Ecommerce SEO Services",
     "intro": "Ecommerce SEO is the work that helps your online store show up when shoppers search for what you sell. Our ecommerce SEO service covers every part of the store.",
@@ -30,6 +48,14 @@ export const content: Content = {
       {
         "title": "Store Structure and Internal Links",
         "text": "We improve how your categories, menus and links are organized, so shoppers and search engines can find your products."
+      },
+      {
+        "title": "Keyword Research for Your Store",
+        "text": "We find the searches your buyers use and map them to the right product and category pages."
+      },
+      {
+        "title": "Reporting",
+        "text": "Simple monthly updates that show what we changed and how your pages are doing."
       },
       {
         "title": "Ecommerce Content for Search",

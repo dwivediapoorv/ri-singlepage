@@ -11,6 +11,24 @@ export const content: Content = {
     "Founders exploring AI agents",
     "Teams buried in manual tasks"
   ],
+  "about": {
+    "title": "What Is AI Automation?",
+    "intro": "AI automation uses AI tools to take over repetitive work, such as answering common questions, sorting requests and moving data between tools. We build it around how your business already works.",
+    "items": [
+      {
+        "title": "Less manual work",
+        "text": "Your team spends time on what needs a person."
+      },
+      {
+        "title": "Faster replies",
+        "text": "Common questions answered quickly."
+      },
+      {
+        "title": "A person stays in charge",
+        "text": "We keep a human in the loop where it matters."
+      }
+    ]
+  },
   "services": {
     "title": "Our AI Automation Services",
     "intro": "AI automation takes repetitive work off your team. Our AI automation service starts from your workflow and picks the right tool for it.",

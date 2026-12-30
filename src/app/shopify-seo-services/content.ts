@@ -12,6 +12,24 @@ export const content: Content = {
     "New Shopify stores",
     "Stores that just moved to Shopify",
   ],
+  "about": {
+    "title": "What Is Shopify SEO?",
+    "intro": "Shopify SEO is the work that helps your Shopify store show up in search results, so more people who are looking for what you sell can find you. It covers your product pages, collections, store structure and technical setup.",
+    "items": [
+      {
+        "title": "More of the right visitors",
+        "text": "Shoppers who are already looking for what you sell."
+      },
+      {
+        "title": "Less reliance on ads",
+        "text": "Search traffic keeps coming without paying per click."
+      },
+      {
+        "title": "A store that lasts",
+        "text": "Fixes that keep paying off month after month."
+      }
+    ]
+  },
   services: {
     title: "Our Shopify SEO Services",
     intro:

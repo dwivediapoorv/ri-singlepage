@@ -11,6 +11,24 @@ export const content: Content = {
     "Stores that need ongoing care",
     "Stores that need a custom feature"
   ],
+  "about": {
+    "title": "What Is WooCommerce Development?",
+    "intro": "WooCommerce development is building and looking after online stores on WooCommerce, the store plugin for WordPress. It covers new stores, custom plugins, integrations, themes, speed and support.",
+    "items": [
+      {
+        "title": "A store built to sell",
+        "text": "Pages, products and checkout set up your way."
+      },
+      {
+        "title": "Features you need",
+        "text": "Custom plugins and links to your tools."
+      },
+      {
+        "title": "Kept running well",
+        "text": "Speed, fixes and support."
+      }
+    ]
+  },
   "services": {
     "title": "Our WooCommerce Development Services",
     "intro": "From a new store to a fix on an old one, our WooCommerce development service covers what an online store needs.",

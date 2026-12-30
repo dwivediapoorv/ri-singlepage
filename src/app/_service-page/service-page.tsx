@@ -17,6 +17,7 @@ export type Content = {
   buttonText?: string;
   badge?: { big: string; small: string; bigFirst?: boolean };
   audiences: string[];
+  about?: Block;
   services: Block;
   blocks: Block[];
   reasons: Block;
@@ -117,7 +118,7 @@ const defaultNext = [
 export default function ServicePage({ c }: { c: Content }) {
   const siteUrl = "https://www.rareinput.com";
   const pageUrl = `${siteUrl}/${c.slug}`;
-  const sections: Block[] = [c.services, ...c.blocks, c.reasons];
+  const sections: Block[] = [...(c.about ? [c.about] : []), c.services, ...c.blocks, c.reasons];
   // sections + the "How it works" timeline
   const bgs = pickBackgrounds(sections.length + 1);
   const howBg = bgs[bgs.length - 1];

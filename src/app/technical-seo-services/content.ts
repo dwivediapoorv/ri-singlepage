@@ -11,6 +11,24 @@ export const content: Content = {
     "Stores after a redesign or migration",
     "Large sites with duplicate pages"
   ],
+  "about": {
+    "title": "What Is Technical SEO?",
+    "intro": "Technical SEO is the work that makes sure search engines can crawl, understand and index your website. It covers site structure, speed, redirects, structured data and the settings that decide which pages appear in search.",
+    "items": [
+      {
+        "title": "Pages get found",
+        "text": "Search engines can reach your important pages."
+      },
+      {
+        "title": "Pages get indexed",
+        "text": "The right pages appear in search results."
+      },
+      {
+        "title": "A faster site",
+        "text": "Quicker loading for visitors and search engines."
+      }
+    ]
+  },
   "services": {
     "title": "Our Technical SEO Services",
     "intro": "Technical SEO is the work that makes sure search engines can find, read and understand your website. Our technical SEO service finds the problems and fixes them.",

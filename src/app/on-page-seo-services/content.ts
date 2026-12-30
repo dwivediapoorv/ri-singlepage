@@ -11,6 +11,24 @@ export const content: Content = {
     "Blogs that do not get found",
     "Sites with duplicate titles"
   ],
+  "about": {
+    "title": "What Is On-Page SEO?",
+    "intro": "On-page SEO is the work done on the pages themselves: titles, descriptions, headings, copy and internal links. It makes each page clear about what it offers, to visitors and to search engines.",
+    "items": [
+      {
+        "title": "Clear pages",
+        "text": "Each page is about one thing, and says so."
+      },
+      {
+        "title": "More clicks",
+        "text": "Titles and descriptions people want to click."
+      },
+      {
+        "title": "Easier to navigate",
+        "text": "Links that lead visitors to the pages that matter."
+      }
+    ]
+  },
   "services": {
     "title": "Our On-Page SEO Services",
     "intro": "On-page SEO is the work done on the pages themselves, so search engines and visitors both understand what each page is about.",

@@ -11,6 +11,24 @@ export const content: Content = {
     "Brands starting with paid ads",
     "Accounts that waste spend"
   ],
+  "about": {
+    "title": "What Is Google Ads Management?",
+    "intro": "Google Ads management is the setup, running and improvement of your ads on Google. Search ads show when people search for what you sell, and Shopping ads show your products with photo and price.",
+    "items": [
+      {
+        "title": "Show up at the right moment",
+        "text": "When people are searching for what you offer."
+      },
+      {
+        "title": "Control your spend",
+        "text": "You set the budget and see where it goes."
+      },
+      {
+        "title": "Ongoing improvement",
+        "text": "We adjust campaigns as results come in."
+      }
+    ]
+  },
   "services": {
     "title": "Our Google Ads Management Services",
     "intro": "Google Ads puts your business in front of people who are searching for what you offer. Our service covers setting up, running and improving your account.",

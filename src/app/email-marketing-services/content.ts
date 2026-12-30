@@ -11,6 +11,24 @@ export const content: Content = {
     "Businesses starting with email",
     "Stores with no abandoned-cart emails"
   ],
+  "about": {
+    "title": "What Is Email Marketing for Ecommerce?",
+    "intro": "Email marketing lets you talk to people who already know your brand. For online stores it means campaigns about products and offers, and automatic emails such as welcome and abandoned-cart emails.",
+    "items": [
+      {
+        "title": "Repeat customers",
+        "text": "Bring buyers back to your store."
+      },
+      {
+        "title": "Recovered carts",
+        "text": "Remind shoppers about items they left."
+      },
+      {
+        "title": "A channel you own",
+        "text": "Your list does not depend on an ad platform."
+      }
+    ]
+  },
   "services": {
     "title": "Our Email Marketing Services",
     "intro": "Email lets you talk to people who already know your brand. Our email marketing service covers the setup and the ongoing work.",

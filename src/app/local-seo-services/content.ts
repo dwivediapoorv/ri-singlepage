@@ -11,6 +11,24 @@ export const content: Content = {
     "Brands with several locations",
     "Businesses with no Google profile"
   ],
+  "about": {
+    "title": "What Is Local SEO?",
+    "intro": "Local SEO is the work that helps your business show up in search results when people nearby look for what you offer. It covers your Google Business Profile, local listings and the pages on your website for your area.",
+    "items": [
+      {
+        "title": "Found nearby",
+        "text": "Show up for customers in your area."
+      },
+      {
+        "title": "Calls and visits",
+        "text": "A profile that makes it easy to contact you."
+      },
+      {
+        "title": "Trusted details",
+        "text": "Correct, consistent business information everywhere."
+      }
+    ]
+  },
   "services": {
     "title": "Our Local SEO Services",
     "intro": "Local SEO is the work that helps your business show up when people nearby search for what you offer.",

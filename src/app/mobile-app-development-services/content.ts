@@ -11,6 +11,24 @@ export const content: Content = {
     "Brands with an app to update",
     "Founders testing a first version"
   ],
+  "about": {
+    "title": "What Is Mobile App Development?",
+    "intro": "Mobile app development is designing and building apps for phones. We build with Flutter, which lets us make iOS and Android apps from one codebase, then keep them updated after launch.",
+    "items": [
+      {
+        "title": "iOS and Android together",
+        "text": "One build for both phones."
+      },
+      {
+        "title": "Built around your idea",
+        "text": "Designed with you, step by step."
+      },
+      {
+        "title": "Supported after launch",
+        "text": "Updates and fixes when you need them."
+      }
+    ]
+  },
   "services": {
     "title": "Our Mobile App Development Services",
     "intro": "We build apps from your idea, with you involved at each step. Our mobile app development service covers design, build and support.",

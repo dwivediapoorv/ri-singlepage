@@ -11,6 +11,24 @@ export const content: Content = {
     "Stores on WordPress",
     "Stores with many products"
   ],
+  "about": {
+    "title": "What Is WooCommerce SEO?",
+    "intro": "WooCommerce SEO is the work that helps your WooCommerce store show up in search results. It covers product and category pages, store structure, plugins and technical fixes.",
+    "items": [
+      {
+        "title": "Better product pages",
+        "text": "Pages that match what shoppers search for."
+      },
+      {
+        "title": "Cleaner store",
+        "text": "No duplicate pages from filters and variations."
+      },
+      {
+        "title": "More store traffic",
+        "text": "Visitors who are ready to buy."
+      }
+    ]
+  },
   "services": {
     "title": "Our WooCommerce SEO Services",
     "intro": "WooCommerce SEO is the work that helps your online store show up when people search for what you sell. Our WooCommerce SEO service covers the whole store.",

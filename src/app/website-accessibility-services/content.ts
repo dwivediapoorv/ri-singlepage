@@ -11,6 +11,24 @@ export const content: Content = {
     "Stores with accessibility issues",
     "Teams starting a redesign"
   ],
+  "about": {
+    "title": "What Are Website Accessibility Services?",
+    "intro": "Website accessibility services make your site usable by people with disabilities, including people who use screen readers or keyboards. We audit your site, fix the issues we find against the WCAG guidelines and build accessibility into new pages.",
+    "items": [
+      {
+        "title": "More people can use your site",
+        "text": "Including people who use assistive tools."
+      },
+      {
+        "title": "Clearer for everyone",
+        "text": "Readable text, clear forms and simple navigation."
+      },
+      {
+        "title": "Fewer problems later",
+        "text": "Issues found and fixed early."
+      }
+    ]
+  },
   "services": {
     "title": "Our Website Accessibility Services",
     "intro": "An accessible website works for people who use screen readers, keyboards and other tools. Our accessibility service covers finding the problems and fixing them.",

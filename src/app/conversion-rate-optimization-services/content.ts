@@ -11,6 +11,24 @@ export const content: Content = {
     "Landing pages that underperform",
     "Stores with high cart abandonment"
   ],
+  "about": {
+    "title": "What Is Conversion Rate Optimization?",
+    "intro": "Conversion rate optimization, or CRO, is the work of getting more of your existing visitors to buy, sign up or get in touch. We look at where visitors drop off and improve those pages and steps.",
+    "items": [
+      {
+        "title": "More from the same traffic",
+        "text": "Turn more visitors into customers."
+      },
+      {
+        "title": "Fewer drop-offs",
+        "text": "Fix the steps where people leave."
+      },
+      {
+        "title": "Changes you can review",
+        "text": "You see what changed and why."
+      }
+    ]
+  },
   "services": {
     "title": "Our Conversion Rate Optimization Services",
     "intro": "Conversion rate optimization is the work of getting more of your existing visitors to take the next step. Our CRO service looks at where visitors drop off and fixes it.",
